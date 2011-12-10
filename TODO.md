@@ -1,0 +1,5 @@
+This page lists tasks available for contributors. If you want to help out in Slic3r development, you could choose a task among these that are needed for sure.
+
+* An algorithm for [[Skeletonization]] of thin polygons. We need this for thin walls and other things. This could be the port of an existing algorithm or an original idea.
+
+* A hexagonal infill pattern.
