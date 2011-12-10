@@ -8,5 +8,11 @@ One option is to compute the [straight skeleton](http://en.wikipedia.org/wiki/St
 
 * <strike>make Perl bindings for CGAL</strike> unfortunately, CGAL license is not compatible with GPL
 * make a Perl or C or C++ port of the [camp skeleton](http://code.google.com/p/campskeleton/) Java library
+* make a new straight skeleton implementation (could this be easier since we're dealing with a subset of polygons?)
 
-Other ideas include [Voronoi diagrams](http://en.wikipedia.org/wiki/Voronoi_diagram) but I didn't get much far there.
+Other ideas include:
+
+* [Voronoi diagrams](http://en.wikipedia.org/wiki/Voronoi_diagram) but I didn't get much far there
+* find a way to split the polygons in their sides (halves) and only use one (we don't care much that the result isn't in the very middle)
+
+This problem is known as [skeletonization](http://www.google.com/search?q=skeletonization) or [topological skeleton](http://en.wikipedia.org/wiki/Topological_skeleton) or [medial axis](http://en.wikipedia.org/wiki/Medial_axis). It is a common problem for GIS applications (for example, to find the axis of a river). The Internet is full of theoretical papers, but they don't provide any code implementation or they talk about bitmaps.
