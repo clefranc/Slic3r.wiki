@@ -1,1 +1,1 @@
-Welcome to the Slic3r wiki!
+If you want to contribute to the Slic3r development, checkout the [ToDo] page which lists tasks available for contributors.
