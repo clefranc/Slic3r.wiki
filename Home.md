@@ -1,1 +1,1 @@
-If you want to contribute to the Slic3r development, checkout the [ToDo] page which lists tasks available for contributors.
+If you want to contribute to the Slic3r development, checkout the [[TODO]] page which lists tasks available for contributors.
