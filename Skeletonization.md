@@ -30,6 +30,7 @@ Allowed area: The area of polyline
 4. Cleanup. Remove segments which are under a threshold. The threshold may be coming from physical experiment of printing (lets say: no segment under 0.1mm) OR the threshold is the shortest segment of the original polyline
 
 To test the idea, I drew several testcases in qcad. Here is a dump of the pictures:
+
 ![test1](http://farm8.staticflickr.com/7166/6504304259_a7df02b9f8.jpg)
 ![test1](http://farm8.staticflickr.com/7004/6504307645_a83b827b7c.jpg)
 ![test1](http://farm8.staticflickr.com/7028/6504316929_ac33347e9f_z.jpg)
@@ -38,20 +39,24 @@ To test the idea, I drew several testcases in qcad. Here is a dump of the pictur
 ![test1](http://farm8.staticflickr.com/7172/6504329663_677762d83f.jpg)
 
 Approximation a curved line (make a polyline first):
+
 ![approximation](http://farm8.staticflickr.com/7167/6504348733_da7826c49b.jpg)
 ![approximation](http://farm8.staticflickr.com/7173/6504353449_65b229ee5a.jpg)
 
 More corner cases:
+
 ![Crescent shape](http://farm8.staticflickr.com/7019/6504386861_4583a3f875.jpg)
 ![Crescent shape](http://farm8.staticflickr.com/7027/6504394087_98c402bd04.jpg)
 ![Crescent shape](http://farm8.staticflickr.com/7014/6504405613_01b40eb592.jpg)
 ![Crescent shape](http://farm8.staticflickr.com/7152/6504419565_8f5005517e.jpg)
 
 A really tricky corner case:)
+
 ![Watch the corner:)](http://farm8.staticflickr.com/7156/6504445581_0950e9b613.jpg)
 ![Watch the corner:)](http://farm8.staticflickr.com/7011/6504473073_0a3fe82b73_z.jpg)
 ![Watch the corner:)](http://farm8.staticflickr.com/7031/6504482069_2760421a3f_z.jpg)
 
 A really steril testcase:
+
 ![Steril testcase](http://farm8.staticflickr.com/7034/6504492467_c802b7b734.jpg)
 ![Steril testcase](http://farm8.staticflickr.com/7160/6504498657_e4a0424ed2.jpg)
