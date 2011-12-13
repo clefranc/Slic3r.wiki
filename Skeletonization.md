@@ -18,6 +18,10 @@ Other ideas include:
 
 This problem is known as [skeletonization](http://www.google.com/search?q=skeletonization) or [topological skeleton](http://en.wikipedia.org/wiki/Topological_skeleton) or [medial axis](http://en.wikipedia.org/wiki/Medial_axis). It is a common problem for GIS applications (for example, to find the axis of a river). The Internet is full of theoretical papers, but they don't provide any code implementation or they talk about bitmaps.
 
+***
+
+### An idea by Arcol
+
 Here is my idea:
 
 Do at each vertex a bisector line and connect their midpoints.
