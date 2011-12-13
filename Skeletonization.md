@@ -31,7 +31,7 @@ Do at each vertex a bisector line and connect their midpoints.
 ## Algorithm:
 1. Iterate through vertices and draw a bisector line, the length is where it reach the perimeter of the allowed area. 
 2. Determine the midpoints of each bisector line
-3. Connect the midpoints to its nearest neighboor, if and only if the connecting line travels within the allowed area only.
+3. Connect the midpoints to its nearest neighboor, if and only if the connecting line travels within the allowed area only. (Here are a python example)[http://www.ariel.com.au/a/python-point-int-poly.html] and the (original site with many useful 2D math solution)[http://paulbourke.net/geometry/linefacet/].
 4. Cleanup. Remove segments which are under a threshold. The threshold may be coming from physical experiment of printing (lets say: no segment under 0.1mm) OR the threshold is the shortest segment of the original polyline
 
 To test the idea, I drew several testcases in qcad. Here is a dump of the pictures:
