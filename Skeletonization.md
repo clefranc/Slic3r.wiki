@@ -3,6 +3,7 @@ We need an algorithm to transform a thin polygon into a polyline by collapsing i
 In the following example, the input polygons (defined as XY points) are in black and the desired output is in orange. We do not care about the exact position of the resulting skeleton polyline, so there's large tolerance there.
 
 ![Thin polygons](http://i42.tinypic.com/2akazb.png)
+![Thin polygons](http://dl.dropbox.com/u/3775100/thin_polygons2.png)
 
 One option is to compute the [straight skeleton](http://en.wikipedia.org/wiki/Straight_skeleton) of the polygon and then remove all the leafs (lines going to vertices). This could be accomplished using one of the following options:
 
