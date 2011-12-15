@@ -3,3 +3,5 @@ This page lists tasks available for contributors. If you want to help out in Sli
 * An algorithm for [[Skeletonization]] of thin polygons. We need this for thin walls and other things. This could be the port of an existing algorithm or an original idea.
 
 * A hexagonal infill pattern.
+
+* Perl bindings for the Boost.Geometry library
