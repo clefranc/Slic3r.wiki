@@ -20,15 +20,15 @@ This problem is known as [skeletonization](http://www.google.com/search?q=skelet
 
 ***
 
-### An idea by Arcol
+## An idea by Arcol
 
 Here is my idea:
 
 Do at each vertex a bisector line and connect their midpoints.
 
-##Allowed area: The area of polyline
+### Allowed area: The area of polyline
 
-## Algorithm:
+### Algorithm:
 1. Iterate through vertices and draw a bisector line, the length is where it reach the perimeter of the allowed area. 
 2. Determine the midpoints of each bisector line
 3. Connect the midpoints to its nearest neighboor, if and only if the connecting line travels within the allowed area only. [Here are a python example](http://www.ariel.com.au/a/python-point-int-poly.htm)] and the [original site with many useful 2D math solution](http://paulbourke.net/geometry/linefacet/).
