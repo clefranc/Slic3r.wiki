@@ -1,4 +1,4 @@
-* Install git if you don't already have (http://code.google.com/p/msysgit/downloads/list?can=3&q=official+Git)
+* Install git if you don't have already (http://code.google.com/p/msysgit/downloads/list?can=3&q=official+Git)
 
 * Download CitrusPerl 5.14 from http://www.citrusperl.com/download.html
 
@@ -14,7 +14,7 @@ perl Makefile.PL
 dmake
 dmake install
 cd ..
-cpan Capture::Tiny JSON ExtUtils::CppGuess Module::Build::WithXSpp3
+cpan Capture::Tiny JSON ExtUtils::CppGuess Module::Build::WithXSpp
 git clone git://github.com/alexrj/Slic3r.git
 cd Slic3r
 perl Build.PL
