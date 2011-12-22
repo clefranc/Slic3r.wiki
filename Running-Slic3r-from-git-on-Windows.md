@@ -15,6 +15,11 @@ Then you can just copy and paste the following lines as they're written here:
 ```
 C:\dev\CitrusPerl\x86\5-14\bin\relocateperl
 C:\dev\CitrusPerl\bin\citrusterm32
+```
+
+Now cd to the directory where you want to install your Slic3r repository (it could be under your Documents directory, for example) and continue copying and pasting the following commands:
+
+```
 git clone git://github.com/alexrj/Math-Libm.git
 cd Math-Libm
 perl Makefile.PL
