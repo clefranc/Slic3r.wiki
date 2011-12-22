@@ -1,4 +1,4 @@
-* Install git if you don't have already (http://code.google.com/p/msysgit/downloads/list?can=3&q=official+Git)
+* Install git if you don't have already (http://code.google.com/p/msysgit/downloads/list?can=3&q=official+Git). Choose to run git from Windows prompt (adjust path environment) instead of git Bash. Line ending conversions don't matter, choose the default.
 
 * Download CitrusPerl 5.14 from http://www.citrusperl.com/download.html
 
