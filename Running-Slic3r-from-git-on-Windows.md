@@ -1,0 +1,27 @@
+* Install git if you don't already have (http://code.google.com/p/msysgit/downloads/list?can=3&q=official+Git)
+
+* Download CitrusPerl 5.14 from http://www.citrusperl.com/download.html
+
+* Open the command prompt and cd to the directory where you downloaded the CitrusPerl installer. Then type:
+
+```
+citrusperl-msw-x86-5-14-r12 -d C:\dev
+C:\dev\CitrusPerl\x86\5-14\bin\relocateperl
+C:\dev\CitrusPerl\bin\citrusterm32
+git clone git://github.com/alexrj/Math-Libm.git
+cd Math-Libm
+perl Makefile.PL
+dmake
+dmake install
+cd ..
+cpan Capture::Tiny JSON ExtUtils::CppGuess Module::Build::WithXSpp3
+git clone git://github.com/alexrj/Slic3r.git
+cd Slic3r
+perl Build.PL
+```
+
+Now you're ready to launch Slic3r by typing:
+
+```
+perl slic3r.pl
+```
