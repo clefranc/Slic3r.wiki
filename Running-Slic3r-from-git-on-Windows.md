@@ -6,6 +6,13 @@
 
 ```
 citrusperl-msw-x86-5-14-r12 -d C:\dev
+```
+
+where you must change `citrusperl-msw-x86-5-14-r12` to the name of the file you downloaded.
+
+Then you can just copy and paste the following lines as they're written here:
+
+```
 C:\dev\CitrusPerl\x86\5-14\bin\relocateperl
 C:\dev\CitrusPerl\bin\citrusterm32
 git clone git://github.com/alexrj/Math-Libm.git
