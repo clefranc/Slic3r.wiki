@@ -29,6 +29,18 @@
       <td><a id="rotate_example"/>180 will turn the object 180 degrees (turn it around)</td>
       <td><a id="rotate_default"/>0</td>
     </tr>
+    <tr>
+      <td><a id="duplicate_x_title"/><strong>Copies along X</strong></td>
+      <td><a id="duplicate_x_description"/>Creates additional copies along X axis</td>
+      <td><a id="duplicate_x_example"/>Using "3" will produce 3 copies of the object on the X axis</td>
+      <td><a id="duplicate_x_default"/>1</td>
+    </tr>
+    <tr>
+      <td><a id="duplicate_y_title"/><strong>Copies along Y</strong></td>
+      <td><a id="duplicate_y_description"/>Creates additional copies along Y axis</td>
+      <td><a id="duplicate_y_example"/>Using "3" will produce 3 copies of the object on the Y axis</td>
+      <td><a id="duplicate_y_default"/>1</td>
+    </tr>
 </table>  
 
 
