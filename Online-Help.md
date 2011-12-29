@@ -18,34 +18,34 @@
       <td><em>Default</em></td>
     </tr>
     <tr>
-      <td><a id="scale_title"/><strong>Scale</strong></td>
+      <td><a id="scale_label"/><strong>Scale</strong></td>
       <td><a id="scale_description"/>Decides whether Slic3r will scale up/down the model</td>
       <td><a id="scale_example"/>1.2 will scale the object to 120% of the original size</td>
       <td><a id="scale_default"/>1 (100%)</td>
     </tr>
     <tr>
-      <td><a id="rotate_title"/><strong>Rotate</strong></td>
+      <td><a id="rotate_label"/><strong>Rotate</strong></td>
       <td><a id="rotate_description"/>Rotates the model around the Z (vertical) axis</td>
       <td><a id="rotate_example"/>180 will turn the object 180 degrees (turn it around)</td>
       <td><a id="rotate_default"/>0</td>
     </tr>
     <tr>
-      <td><a id="duplicate_x_title"/><strong>Copies along X</strong></td>
+      <td><a id="duplicate_x_label"/><strong>Copies along X</strong></td>
       <td><a id="duplicate_x_description"/>Creates additional copies along X axis</td>
       <td><a id="duplicate_x_example"/>Using "3" will produce 3 copies of the object on the X axis</td>
       <td><a id="duplicate_x_default"/>1</td>
     </tr>
     <tr>
-      <td><a id="duplicate_y_title"/><strong>Copies along Y</strong></td>
+      <td><a id="duplicate_y_label"/><strong>Copies along Y</strong></td>
       <td><a id="duplicate_y_description"/>Creates additional copies along Y axis</td>
       <td><a id="duplicate_y_example"/>Using "3" will produce 3 copies of the object on the Y axis</td>
       <td><a id="duplicate_y_default"/>1</td>
     </tr>
     <tr>
-      <td><a id="duplicate_distance_title"/><strong>Distance between copies</strong></td>
+      <td><a id="duplicate_distance_label"/><strong>Distance between copies</strong></td>
       <td><a id="duplicate_distance_description"/>How much space (in mm) will be between copies</td>
       <td><a id="duplicate_distance_example"/>Using "20" will space the objects 20mm apart (from the edge of each object)</td>
-      <td><a id="duplicate_distance_default"/>6</td>
+      <td><a id="duplicate_distance_"/>6</td>
     </tr>
 </table>  
 
