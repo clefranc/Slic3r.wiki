@@ -9,14 +9,18 @@
 
 
 <a id="printsettings"/>
-**Print Settings**
+# Print Settings  
+
 
 
 <a id="printerandfilament"/>
-**Printer and Filament**
+# Printer and Filament  
+
 
 <a id="startendgcode"/>
-**Start/End GCODE**
+# Start/End GCODE  
+
 
 <a id="advanced"/>
-**Advanced**
+# Advanced  
+
