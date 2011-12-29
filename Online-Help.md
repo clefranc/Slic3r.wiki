@@ -1,10 +1,10 @@
 **NOTE: This page is a work in progress. I'll remove this label when all options have been documented.**
 
 <a href="#printsettings">Print Settings</a>
-     <ul>
-     <li><a href="#transform_section_label">Transform</a></li>
-     <li><a href="#accuracy_section_label">Accuracy</a></li>
-     </ul>  
+<ul>
+<li><a href="#transform_section_label">Transform</a></li>
+<li><a href="#accuracy_section_label">Accuracy</a></li>
+</ul>  
  
 <a href="#printerandfilament">Printer and Filament</a>  
 <a href="#startendgcode">Start/End GCODE</a>  
