@@ -10,15 +10,36 @@
 
 <a id="printsettings"/>
 # Print Settings  
-
+<table>  
+    <tr>
+      <td><em>Option</em></td>
+      <td><em>Description</em></td>
+      <td><em>Example</em></td>
+      <td><em>Default</em></td>
+    </tr>
+    <tr>
+      <td><a id="scale_title"/><strong>Scale</strong></td>
+      <td><a id="scale_description"/>Decides whether Slic3r will scale up/down the model</td>
+      <td><a id="scale_example"/>1.2 will scale the object to 120% of the original size</td>
+      <td><a id="scale_default"/>1 (100%)</td>
+    </tr>
+    <tr>
+      <td><a id="rotate_title"/><strong>Rotate</strong></td>
+      <td><a id="rotate_description"/>Rotates the model around the Z (vertical) axis</td>
+      <td><a id="rotate_example"/>180 will turn the object 180 degrees (turn it around)</td>
+      <td><a id="rotate_default"/>0</td>
+    </tr>
+</table>  
 
 
 <a id="printerandfilament"/>
 # Printer and Filament  
 
 
+
 <a id="startendgcode"/>
 # Start/End GCODE  
+
 
 
 <a id="advanced"/>
