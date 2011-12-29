@@ -1,6 +1,6 @@
 **NOTE: This page is a work in progress. I'll remove this label when all options have been documented.**
 
-<a href="#printsettings">Print Settings</a>
+<a href="#printsettings_tab_label">Print Settings</a>
 <ul>
 <li><a href="#transform_section_label">Transform</a></li>
 <li><a href="#accuracy_section_label">Accuracy</a></li>
@@ -13,7 +13,7 @@
 
 
 
-<a id="printsettings"/>
+<a id="printsettings_tab_label"/>
 # Print Settings  
 
 ## <a id="transform_section_label"/>Transform  
