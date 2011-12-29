@@ -43,7 +43,7 @@
     </tr>
     <tr>
       <td><a id="duplicate_distance_title"/><strong>Distance between copies</strong></td>
-      <td><a id="duplicate_distance_description"/>How much space (in mm) will be between copies/td>
+      <td><a id="duplicate_distance_description"/>How much space (in mm) will be between copies</td>
       <td><a id="duplicate_distance_example"/>Using "20" will space the objects 20mm apart (from the edge of each object)</td>
       <td><a id="duplicate_distance_default"/>6</td>
     </tr>
