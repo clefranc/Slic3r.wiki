@@ -41,6 +41,12 @@
       <td><a id="duplicate_y_example"/>Using "3" will produce 3 copies of the object on the Y axis</td>
       <td><a id="duplicate_y_default"/>1</td>
     </tr>
+    <tr>
+      <td><a id="duplicate_distance_title"/><strong>Distance between copies</strong></td>
+      <td><a id="duplicate_distance_description"/>How much space (in mm) will be between copies/td>
+      <td><a id="duplicate_distance_example"/>Using "20" will space the objects 20mm apart (from the edge of each object)</td>
+      <td><a id="duplicate_distance_default"/>6</td>
+    </tr>
 </table>  
 
 
