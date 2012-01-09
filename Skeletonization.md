@@ -1,3 +1,5 @@
+**UPDATE: no more needed! :)**
+
 We need an algorithm to transform a thin polygon into a polyline by collapsing its edges. *Thin polygon* here means that it's a polygon whose width doesn't exceed a given known value.
 
 In the following example, the input polygons (defined as XY points) are in black and the desired output is in orange. We do not care about the exact position of the resulting skeleton polyline, so there's large tolerance there.
