@@ -78,10 +78,38 @@
       <td><a id="first_layer_height_ratio_default"/>1</td>
     </tr>
     <tr>
-      <td><a id="infill_every_n_layers_label"/><strong></strong></td>
+      <td><a id="infill_every_n_layers_label"/><strong>Infill Every N Layers</strong></td>
       <td><a id="infill_every_n_layers_description"/></td>
       <td><a id="infill_every_n_layers_example"/></td>
       <td><a id="infill_every_n_layers_default"/>1</td>
+</table>  
+
+## <a id="skirt_section_label"/>Skirt
+
+<table>  
+    <tr>
+      <td><em>Option</em></td>
+      <td><em>Description</em></td>
+      <td><em>Example</em></td>
+      <td><em>Default</em></td>
+    </tr>
+    <tr>
+      <td><a id="loops_label"/><strong>Loops</strong></td>
+      <td><a id="loops_description"/>Defines the number of loops to print surrounding the object to print</td>
+      <td><a id="loops_example"/>2 loops would mean that before printing the object, the printer will print 2 complete loops around the object to be printed</td>
+      <td><a id="loops_default"/>1</td>
+    </tr>
+    <tr>
+      <td><a id="distance_from_object_label"/><strong>Distance From Object (mm)</strong></td>
+      <td><a id="distance_from_object_description"/>The amount of distance between the loops and the object that will be printed</td>
+      <td><a id="distance_from_object_example"/>10 would mean that the loops will be printed 10mm (1cm) away from the object</td>
+      <td><a id="first_layer_height_ratio_default"/>6 (mm)</td>
+    </tr>
+    <tr>
+      <td><a id="skirt_height_label"/><strong>Skirt Height (Layers)</strong></td>
+      <td><a id="skirt_height_description"/>The amount of layers that the skirt will be printed for</td>
+      <td><a id="skirt_height_example"/>5 would mean the the skirt is printed for the first 5 layers of the object</td>
+      <td><a id="skirt_height_default"/>1</td>
 </table>  
 
 <a id="printerandfilament"/>
