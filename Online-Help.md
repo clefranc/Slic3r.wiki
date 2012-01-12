@@ -203,6 +203,46 @@
 <a id="printer_and_filament"/>
 # Printer and Filament  
 
+## <a id="printer_section_label"/>Printer
+
+<table>  
+    <tr>
+      <td><em>Option</em></td>
+      <td><em>Description</em></td>
+      <td><em>Example</em></td>
+      <td><em>Default</em></td>
+    </tr>
+    <tr>
+      <td><a id="nozzle_diameter_label"/><strong>Nozzle Diameter</strong></td>
+      <td><a id="nozzle_diameter_description"/>The diameter of the nozzle you use</td>
+      <td><a id="nozzle_diameter_example"/>0.5 means that your nozzle has a 0.5mm hole in it where the plastic it extruded from</td>
+      <td><a id="nozzle_diameter_default"/>0.5 (mm)</td>
+    </tr>
+    <tr>
+      <td><a id="printer_center_label"/><strong>Printer Center</strong></td>
+      <td><a id="printer_center_description"/>The center of the X-axis and Y-axis</td>
+      <td><a id="printer_center_example"/>X: 100 and Y: 100 means that the center of your printbed is located at 100mm in the X-direction and 100mm in the Y-direction</td>
+      <td><a id="printer_center_default"/>X: 100, Y:100 (mm)</td>
+    </tr>
+    <tr>
+      <td><a id="use_relative_e_distances_label"/><strong>Use Relative E Distances</strong></td>
+      <td><a id="use_relative_e_distances_description"/></td>
+      <td><a id="use_relative_e_distances_example"/></td>
+      <td><a id="use_relative_e_distances_default"/>Unchecked</td>
+    </tr>
+    <tr>
+      <td><a id="extrusion_axis_label"/><strong>Extrusion Axis</strong></td>
+      <td><a id="extrusion_axis_description"/>The name of the axis (motor) that is used to extrude from</td>
+      <td><a id="extrusion_axis_example"/>E means that the axis you use to extrude from is defined as the letter "E"</td>
+      <td><a id="extrusion_axis_default"/>E</td>
+    </tr>
+    <tr>
+      <td><a id="z_offset_label"/><strong>Z Offset</strong></td>
+      <td><a id="z_offset_description"/></td>
+      <td><a id="z_offset_example"/></td>
+      <td><a id="z_offset_default"/>0</td>
+    </tr>
+</table>  
 
 
 <a id="start_end_gcode"/>
