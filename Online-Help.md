@@ -56,7 +56,33 @@
       <td><a id="duplicate_distance_"/>6</td>
     </tr>
 </table>  
+## <a id="accuracy_section_label"/>Accuracy
 
+<table>  
+    <tr>
+      <td><em>Option</em></td>
+      <td><em>Description</em></td>
+      <td><em>Example</em></td>
+      <td><em>Default</em></td>
+    </tr>
+    <tr>
+      <td><a id="layer_height_label"/><strong>Layer height (mm)</strong></td>
+      <td><a id="layer_height_description"/>Defines the height of every layer</td>
+      <td><a id="layer_height_example"/>An object that is 5mm high and printed at 0.5mm layer height will be printed in 10 layers. With every layer 0.5mm high</td>
+      <td><a id="layer_height_default"/>0.4mm</td>
+    </tr>
+    <tr>
+      <td><a id="first_layer_height_ratio_label"/><strong>First Layer Height Ratio</strong></td>
+      <td><a id="first_layer_height_ratio_description"/>This defines the ratio (percentage) at wich the first layer will be printed</td>
+      <td><a id="first_layer_height_ratio_example"/>A ratio of 0.75 with layer height set at 0.4mm would mean a first layer printed at 0.3mm</td>
+      <td><a id="first_layer_height_ratio_default"/>1</td>
+    </tr>
+    <tr>
+      <td><a id="infill_every_n_layers_label"/><strong></strong></td>
+      <td><a id="infill_every_n_layers_description"/></td>
+      <td><a id="infill_every_n_layers_example"/></td>
+      <td><a id="infill_every_n_layers_default"/>1</td>
+</table>  
 
 <a id="printerandfilament"/>
 # Printer and Filament  
