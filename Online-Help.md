@@ -69,13 +69,13 @@
       <td><a id="layer_height_label"/><strong>Layer height (mm)</strong></td>
       <td><a id="layer_height_description"/>Defines the height of every layer</td>
       <td><a id="layer_height_example"/>An object that is 5mm high and printed at 0.5mm layer height will be printed in 10 layers. With every layer 0.5mm high</td>
-      <td><a id="layer_height_default"/>0.4mm</td>
+      <td><a id="layer_height_default"/>0.4 (mm)</td>
     </tr>
     <tr>
       <td><a id="first_layer_height_ratio_label"/><strong>First Layer Height Ratio</strong></td>
       <td><a id="first_layer_height_ratio_description"/>This defines the ratio (percentage) at wich the first layer will be printed</td>
       <td><a id="first_layer_height_ratio_example"/>A ratio of 0.75 with layer height set at 0.4mm would mean a first layer printed at 0.3mm</td>
-      <td><a id="first_layer_height_ratio_default"/>1</td>
+      <td><a id="first_layer_height_ratio_default"/>1 (100%)</td>
     </tr>
     <tr>
       <td><a id="infill_every_n_layers_label"/><strong>Infill Every N Layers</strong></td>
@@ -112,12 +112,59 @@
       <td><a id="skirt_height_default"/>1</td>
 </table>  
 
-<a id="printerandfilament"/>
+## <a id="print_settings_section_label"/>Print Settings
+
+<table>  
+    <tr>
+      <td><em>Option</em></td>
+      <td><em>Description</em></td>
+      <td><em>Example</em></td>
+      <td><em>Default</em></td>
+    </tr>
+    <tr>
+      <td><a id="perimeters_label"/><strong>Perimeters</strong></td>
+      <td><a id="perimeters_description"/>The number of outlines on an object for every layer</td>
+      <td><a id="perimeters_example"/>2 will draw 2 solid outlines around the edge of the object</td>
+      <td><a id="perimeters_default"/>3</td>
+    </tr>
+    <tr>
+      <td><a id="solid_layers_label"/><strong>Solid Layers</strong></td>
+      <td><a id="solid_layers_description"/>The amount of layers that will be completely filled (top and bottom of object)</td>
+      <td><a id="solid_layers_example"/>5 will produce 5 solid layers on the top and 5 layers on the bottom of the object</td>
+      <td><a id="solid_layers_default"/>3</td>
+    </tr>
+    <tr>
+      <td><a id="fill_density_label"/><strong>Fill Density</strong></td>
+      <td><a id="fill_density_description"/>Is the amount of infill to be used when filling the internal space in your object</td>
+      <td><a id="fill_density_example"/>0.5 will fill 50% off the layer with plastic</td>
+      <td><a id="fill_density_default"/>0.4 (40%)</td>
+    </tr>
+    <tr>
+      <td><a id="fill_angle_label"/><strong>Fill angle (°)</strong></td>
+      <td><a id="fill_angle_description"/>The angle at which the infill will be put on the layers</td>
+      <td><a id="fill_angle_example"/>45 degrees will start to draw the infill at a 45 degree angle between Y and X axis</td>
+      <td><a id="fill_angle_default"/>45°</td>
+    </tr>
+    <tr>
+      <td><a id="fill_pattern_label"/><strong>Fill Pattern</strong></td>
+      <td><a id="fill_pattern_description"/>The algorithm used to calculate the infill pattern</td>
+      <td><a id="fill_pattern_example"/></td>
+      <td><a id="fill_pattern_default"/>rectilinear</td>
+    </tr>
+    <tr>
+      <td><a id="solid_fill_pattern_label"/><strong>Solid Fill Pattern</strong></td>
+      <td><a id="solid_fill_pattern_description"/></td>
+      <td><a id="solid_fill_pattern_example"/></td>
+      <td><a id="solid_fill_pattern_default"/>rectilinear</td>
+    </tr>
+</table>  
+
+<a id="printer_and_filament"/>
 # Printer and Filament  
 
 
 
-<a id="startendgcode"/>
+<a id="start_end_gcode"/>
 # Start/End GCODE  
 
 
