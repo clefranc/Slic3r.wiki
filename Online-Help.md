@@ -159,6 +159,47 @@
     </tr>
 </table>  
 
+## <a id="retraction_section_label"/>Retraction
+
+<table>  
+    <tr>
+      <td><em>Option</em></td>
+      <td><em>Description</em></td>
+      <td><em>Example</em></td>
+      <td><em>Default</em></td>
+    </tr>
+    <tr>
+      <td><a id="length_label"/><strong>Length (mm)</strong></td>
+      <td><a id="perimeters_description"/>The amount of filament to be retracted before repositioning</td>
+      <td><a id="perimeters_example"/>1 will retract 1mm of filament every time the extruder travels </td>
+      <td><a id="perimeters_default"/>1 (mm)</td>
+    </tr>
+    <tr>
+      <td><a id="lift_z_label"/><strong>Lift Z (mm)</strong></td>
+      <td><a id="lift_z_description"/>The distance the Z-axis will move up before it moves to a new point of extrusion</td>
+      <td><a id="lift_z_example"/>5 will move the Z-axis up 5mm every time the extruder moves to a new point of extrusion</td>
+      <td><a id="lift_z_default"/>0 (mm)</td>
+    </tr>
+    <tr>
+      <td><a id="speed_label"/><strong>Speed (mm/s)</strong></td>
+      <td><a id="speed_description"/>The speed at which the Z-axis moves up and down</td>
+      <td><a id="speed_example"/>30 will move the Z-axis up and down at 30mm per second</td>
+      <td><a id="speed_default"/>30 (mm/s)</td>
+    </tr>
+    <tr>
+      <td><a id="extra_length_on_restart_label"/><strong>Extra Length On Restart</strong></td>
+      <td><a id="extra_length_on_restart_description"/></td>
+      <td><a id="extra_length_on_restart_example"/></td>
+      <td><a id="extra_length_on_restart_default"/>0</td>
+    </tr>
+    <tr>
+      <td><a id="minimum_travel_after_retraction_label"/><strong>Minimum Travel After Retraction (mm)</strong></td>
+      <td><a id="minimum_travel_after_retraction_description"/>The minimum amount for the extruder to travel before it reverses filament</td>
+      <td><a id="minimum_travel_after_retraction_example"/>2 means that the extruder will only revers filament after repositioning further then 2mm</td>
+      <td><a id="minimum_travel_after_retraction_default"/>2 (mm)</td>
+    </tr>
+</table>  
+
 <a id="printer_and_filament"/>
 # Printer and Filament  
 
