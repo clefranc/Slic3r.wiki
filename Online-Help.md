@@ -1,19 +1,19 @@
 **NOTE: This page is a work in progress. I'll remove this label when all options have been documented.**
 
-<a href="#printsettings_tab_label">Print Settings</a>
+<a href="#print_settings_tab_label">Print Settings</a>
 <ul>
 <li><a href="#transform_section_label">Transform</a></li>
 <li><a href="#accuracy_section_label">Accuracy</a></li>
 </ul>  
  
-<a href="#printerandfilament">Printer and Filament</a>  
-<a href="#startendgcode">Start/End GCODE</a>  
+<a href="#printer_and_filament">Printer and Filament</a>  
+<a href="#start_end_gcode">Start/End GCODE</a>  
 <a href="#advanced">Advanced</a>  
 
 
 
 
-<a id="printsettings_tab_label"/>
+<a id="print_settings_tab_label"/>
 # Print Settings  
 
 ## <a id="transform_section_label"/>Transform  
