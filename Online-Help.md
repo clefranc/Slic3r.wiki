@@ -88,8 +88,8 @@
     </tr>
     <tr>
       <td><a id="infill_every_n_layers_label"/><strong>Infill Every N Layers</strong></td>
-      <td><a id="infill_every_n_layers_description"/></td>
-      <td><a id="infill_every_n_layers_example"/></td>
+      <td><a id="infill_every_n_layers_description"/>Define how often to infill, rather than every layer</td>
+      <td><a id="infill_every_n_layers_example"/>2 would infill on every other layer</td>
       <td><a id="infill_every_n_layers_default"/>1</td>
 </table>  
 
@@ -197,8 +197,8 @@
     </tr>
     <tr>
       <td><a id="extra_length_on_restart_label"/><strong>Extra Length On Restart</strong></td>
-      <td><a id="extra_length_on_restart_description"/></td>
-      <td><a id="extra_length_on_restart_example"/></td>
+      <td><a id="extra_length_on_restart_description"/>Extrude this amount extra when restarting after a retract</td>
+      <td><a id="extra_length_on_restart_example"/>1 would add 1mm of extrusion. A 2mm retract would then be followed by a 3mm extrusion</td>
       <td><a id="extra_length_on_restart_default"/>0</td>
     </tr>
     <tr>
@@ -235,7 +235,7 @@
     </tr>
     <tr>
       <td><a id="use_relative_e_distances_label"/><strong>Use Relative E Distances</strong></td>
-      <td><a id="use_relative_e_distances_description"/></td>
+      <td><a id="use_relative_e_distances_description"/>Specify extruder movements relative to the previous position, rather than in absolute terms</td>
       <td><a id="use_relative_e_distances_example"/></td>
       <td><a id="use_relative_e_distances_default"/>Unchecked</td>
     </tr>
@@ -247,8 +247,8 @@
     </tr>
     <tr>
       <td><a id="z_offset_label"/><strong>Z Offset</strong></td>
-      <td><a id="z_offset_description"/></td>
-      <td><a id="z_offset_example"/></td>
+      <td><a id="z_offset_description"/>Amount to add to all Z axis coordinates</td>
+      <td><a id="z_offset_example"/>1 would shift your entire print up 1mm</td>
       <td><a id="z_offset_default"/>0</td>
     </tr>
 </table>  
