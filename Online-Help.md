@@ -244,6 +244,35 @@
     </tr>
 </table>  
 
+## <a id="printer_section_label"/>Filament
+
+<table>  
+    <tr>
+      <td><em>Option</em></td>
+      <td><em>Description</em></td>
+      <td><em>Example</em></td>
+      <td><em>Default</em></td>
+    </tr>
+    <tr>
+      <td><a id="diameter_label"/><strong>Diameter (mm)</strong></td>
+      <td><a id="diameter_description"/>The diameter of the filament used (generally 1.75 or 3mm)</td>
+      <td><a id="diameter_example"/>3 means that your filament has a diameter of 3mm</td>
+      <td><a id="diameter_default"/>3 (mm)</td>
+    </tr>
+    <tr>
+      <td><a id="extrusion_multiplier_label"/><strong>Extrusion Multiplier</strong></td>
+      <td><a id="extrusion_multiplier_description"/>You can use this to compensate for the diameter of the filament</td>
+      <td><a id="extrusion_multiplier_example"/>1.2 would mean that your filament diameter is 120% of the "Filament Diameter" option (3mm x 1.2 = 3.6mm) </td>
+      <td><a id="extrusion_multiplier_default"/>1 (100%)</td>
+    </tr>
+    <tr>
+      <td><a id="temperature_label"/><strong>Temperature (°C)</strong></td>
+      <td><a id="temperature_description"/>The hot-end temperature to print with</td>
+      <td><a id="temperature_example"/>Generally 185°C for PLA and 230°C for ABS</td>
+      <td><a id="temperature_default"/>200 (°C)</td>
+    </tr>
+</table>  
+
 
 <a id="start_end_gcode"/>
 # Start/End GCODE  
