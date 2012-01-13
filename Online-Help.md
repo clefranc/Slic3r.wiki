@@ -349,8 +349,14 @@
 
 <a id="start_end_gcode"/>
 # Start/End GCODE  
-
-
+## <a id="gcode_section_label"/>G-code
+<p id="gcode_text">
+  G-code is a set of instructions used by the printers firmware to interpret motor movements.
+  Slic3r transforms a 3D object into G-code. When printing the code is sent to the printer.
+  For more information about G-code go to: <a href="http://www.reprap.org/wiki/G-code">http://www.reprap.org/wiki/G-code</a>
+</p>
+## <a id="start_gcode_section_label"/>Start G-code
+Start G-code
 
 <a id="advanced"/>
 # Advanced  
