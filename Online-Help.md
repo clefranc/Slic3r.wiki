@@ -267,9 +267,50 @@
     </tr>
     <tr>
       <td><a id="temperature_label"/><strong>Temperature (°C)</strong></td>
-      <td><a id="temperature_description"/>The hot-end temperature to print with</td>
-      <td><a id="temperature_example"/>Generally 185°C for PLA and 230°C for ABS</td>
+      <td><a id="temperature_description"/>The hot-end temperature to print with (generally 185°C for PLA and 230°C for ABS)</td>
+      <td><a id="temperature_example"/>200 would mean that your hotend will be heated to 200°C before and during printing</td>
       <td><a id="temperature_default"/>200 (°C)</td>
+    </tr>
+</table>  
+
+## <a id="printer_section_label"/>Print Speed
+
+<table>  
+    <tr>
+      <td><em>Option</em></td>
+      <td><em>Description</em></td>
+      <td><em>Example</em></td>
+      <td><em>Default</em></td>
+    </tr>
+    <tr>
+      <td><a id="perimeters_label"/><strong>Perimeters (mm/s)</strong></td>
+      <td><a id="perimeters_description"/>The speed at which the outer shell of the object will be printed at</td>
+      <td><a id="perimeters_example"/>30 means that outlines of an object will be printed at 30mm per second</td>
+      <td><a id="perimeters_default"/>30 (mm/s)</td>
+    </tr>
+    <tr>
+      <td><a id="small_perimeters_label"/><strong>Small Perimeters (mm/s)</strong></td>
+      <td><a id="small_perimeters_description"/>The speed at which the perimeters of inner gaps or holes will be printed at</td>
+      <td><a id="small_perimeters_example"/>30 means that inner perimeters will be printed at 30mm per second</td>
+      <td><a id="small_perimeters_default"/>30 (mm/s)</td>
+    </tr>
+    <tr>
+      <td><a id="infill_label"/><strong>Infill (mm/s)</strong></td>
+      <td><a id="infill_description"/>The speed for filling objects</td>
+      <td><a id="infill_example"/>60 means that infill will be printed at 60mm per second</td>
+      <td><a id="infill_default"/>60 (mm/s)</td>
+    </tr>
+    <tr>
+      <td><a id="solid_infill_label"/><strong>Solid Infill (mm/s)</strong></td>
+      <td><a id="solid_infill_description"/>The speed for filling layers that are completely solid, like the first and last few layers of a print</td>
+      <td><a id="solid_infill_example"/>60 means that solid infill will be printed at 60mm per second</td>
+      <td><a id="solid_infill_default"/>60 (mm/s)</td>
+    </tr>
+    <tr>
+      <td><a id="bridges_label"/><strong>Bridges (mm/s)</strong></td>
+      <td><a id="bridges_description"/>The speed for printing bridges (sectors in a print that are not directly printed on underlaying layers</td>
+      <td><a id="bridges_example"/>60 means that bridges will be printed at 60mm per second</td>
+      <td><a id="bridges_default"/>60 (mm/s)</td>
     </tr>
 </table>  
 
