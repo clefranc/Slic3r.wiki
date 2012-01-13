@@ -314,6 +314,29 @@
     </tr>
 </table>  
 
+## <a id="printer_section_label"/>Other Speed Settings
+
+<table>  
+    <tr>
+      <td><em>Option</em></td>
+      <td><em>Description</em></td>
+      <td><em>Example</em></td>
+      <td><em>Default</em></td>
+    </tr>
+    <tr>
+      <td><a id="travel_label"/><strong>Travel (mm/s)</strong></td>
+      <td><a id="travel_description"/>The speed at which the axes move when they are not laying down plastic</td>
+      <td><a id="travel_example"/>130 means that the axes will move at 130mm per second when the printer is travelling</td>
+      <td><a id="travel_default"/>130 (mm/s)</td>
+    </tr>
+    <tr>
+      <td><a id="bottom_layer_speed_ratio_label"/><strong>Bottom Layer Speed Ratio</strong></td>
+      <td><a id="small_perimeters_description"/>The ratio at which the first layer will be printed</td>
+      <td><a id="small_perimeters_example"/>0.3 means that the first layer will be printed at 30% in comparison to the other layers</td>
+      <td><a id="small_perimeters_default"/>0.3 (30%)</td>
+    </tr>
+</table>
+
 
 <a id="start_end_gcode"/>
 # Start/End GCODE  
