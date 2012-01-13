@@ -4,9 +4,18 @@
 <ul>
 <li><a href="#transform_section_label">Transform</a></li>
 <li><a href="#accuracy_section_label">Accuracy</a></li>
+<li><a href="#skirt_section_label">Skirt</a></li>
+<li><a href="#print_settings_section_label">Print Settings</a></li>
+<li><a href="#retraction_section_label">Retraction</a></li>
 </ul>  
  
-<a href="#printer_and_filament">Printer and Filament</a>  
+<a href="#printer_and_filament">Printer and Filament</a>
+<ul>
+<li><a href="#printer_section_label">Printer</a></li>
+<li><a href="#filament_section_label">Filament</a></li>
+<li><a href="#prind_speed_section_label">Print Speed</a></li>
+<li><a href="#other_speed_settings_section_label">Other Speed Settings</a></li>
+</ul>  
 <a href="#start_end_gcode">Start/End GCODE</a>  
 <a href="#advanced">Advanced</a>  
 
