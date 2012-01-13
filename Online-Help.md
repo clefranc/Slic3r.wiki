@@ -355,8 +355,28 @@
   Slic3r transforms a 3D object into G-code. When printing the code is sent to the printer.
   For more information about G-code go to: <a href="http://www.reprap.org/wiki/G-code">http://www.reprap.org/wiki/G-code</a>
 </p>
+
 ## <a id="start_gcode_section_label"/>Start G-code
-Start G-code
+<p id="start_gcode_text">
+  Start G-code is the code that will be executed before the actual print starts.
+  This code can do a variety of things, like home all axes, heat up the extruder and heated bed, ...
+  The default start G-code in slic3r is:
+  <ul>
+    <li>G28 ; home all axes</li>
+  </ul>
+</p>
+
+## <a id="end_gcode_section_label"/>End G-code
+<p id="end_gcode_text">
+  End G-code is the code that will be executed the printing is done.
+  This code can do a variety of things, like home all axes, turn off the extruder and heated bed, turn off the motors, ...
+  The default end G-code in slic3r is:
+  <ul>
+    <li>M104 S0 ; turn off temperature</li>
+    <li>G28 X0  ; home X axis</li>
+    <li>M84     ; disable motors</li>
+  </ul>
+</p>
 
 <a id="advanced"/>
 # Advanced  
