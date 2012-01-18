@@ -1,16 +1,17 @@
-# Making Better .stl
+# Making better .stl models
+## Better .stl by Design
 
-## OpenSCAD
+### OpenSCAD
 
-## FreeCAD
+### FreeCAD
 
-## Blender
+### Blender
 
-# Fixing .stl
+## Fixing broken .stl models
 
-## Meshlab
+### Meshlab
 http://vcg.isti.cnr.it/~dellepiane/8_MeshLab_Mesh_Processing1.pdf
 
-## Netfabb
+### Netfabb
 * Basic -  http://www.netfabb.com/basic.php
 * Cloud -  http://cloud.netfabb.com/
