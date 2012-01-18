@@ -1,5 +1,5 @@
 # Making better .stl models
-## Better .stl by Design
+## Better .stl by design
 
 ### OpenSCAD
 
