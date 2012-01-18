@@ -6,6 +6,8 @@
 
 * [README](https://github.com/alexrj/Slic3r/blob/master/README.markdown) - Covers command line usage and some FAQ
 
+* [Better .stl creation](https://github.com/alexrj/Slic3r/wiki/better_stl) - Tips for creating better .stl models
+
 ## External documentation
 
 * [RichRap's Slic3r Tutorials](http://richrap.blogspot.com/2012/01/slic3r-is-nicer-part-1-settings-and.html)
