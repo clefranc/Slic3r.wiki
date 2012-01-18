@@ -1,5 +1,3 @@
-_Any .stl creation tips should be placed here_
-
 # Making Better .stl
 
 ## OpenSCAD
