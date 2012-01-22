@@ -18,3 +18,5 @@
 * [Fill pattern screenshots](http://captain-slow.dk/2011/12/29/slic3r-fill-options/) - Screenshots showing available fill patterns (from blddk's blog)
 
 * [Teaching Slic3r to remember your settings](http://brazenartifice.wordpress.com/2011/12/05/teaching-slic3r-to-remember-your-settings/)
+
+* [Creating droplets for drag & drop slicing](http://replibot.blogspot.com/2012/01/drag-and-drop-slic3ring.html)
