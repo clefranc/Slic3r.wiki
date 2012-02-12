@@ -26,7 +26,7 @@ perl Makefile.PL
 dmake
 dmake install
 cd ..
-cpan Capture::Tiny JSON ExtUtils::CppGuess Module::Build::WithXSpp
+cpan Capture::Tiny JSON ExtUtils::CppGuess Module::Build::WithXSpp Math::Geometry::Voronoi
 git clone git://github.com/alexrj/Slic3r.git
 cd Slic3r
 perl Build.PL
