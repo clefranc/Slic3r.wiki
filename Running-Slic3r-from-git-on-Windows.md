@@ -17,6 +17,8 @@ C:\dev\CitrusPerl\x86\5-14\bin\relocateperl
 C:\dev\CitrusPerl\bin\citrusterm32
 ```
 
+Note that citrusterm32 opens a terminal where all perl/cpan paths are setup correctly. Don't exit from this terminal, otherwise you'll need to run citrusterm32 again before issueing the following commands.
+
 Now cd to the directory where you want to install your Slic3r repository (it could be under your Documents directory, for example) and continue copying and pasting the following commands:
 
 ```
