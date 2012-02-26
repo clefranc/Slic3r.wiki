@@ -18,7 +18,7 @@ To install the Slic3r dependencies as root, execute the following steps:
     sudo cpan Wx
 
 ## Installing Slic3r dependencies as non-root
-To install the Slic3r dependencies as non-root, first download and unpack [local::lib](http://search.cpan.org/dist/local-lib/) and run the following commands within the newly unpacked local-lib directory:
+To install the Slic3r dependencies as non-root, first download and unpack [local::lib](http://search.cpan.org/dist/local-lib/) and execute the following commands within the newly unpacked local-lib directory:
 
     perl Makefile.PL --bootstrap
     make test && make install
