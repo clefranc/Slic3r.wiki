@@ -22,7 +22,7 @@ To install the Slic3r dependencies as non-root, first download and unpack [local
 
     perl Makefile.PL --bootstrap
     make test && make install
-    echo 'eval $(perl -I$HOME/foo/lib/perl5 -Mlocal::lib=$HOME/foo)' >> ~/.bashrc
+    echo 'eval $(perl -I$HOME/perl5/lib/perl5 -Mlocal::lib)' >> ~/.bashrc
     cd
     source ~/.bashrc
 
