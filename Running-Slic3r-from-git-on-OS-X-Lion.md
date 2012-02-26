@@ -1,4 +1,4 @@
-Xcode 4.3 removed the ``/Developer`` directory that has historically been used for development tools on OS X.  Because of this, the Wx module necessary for Slic3r fails to install. In order to install Xcode so that Slic3r and its dependencies will build correctly, follow these steps:
+Xcode 4.3 [removed](https://developer.apple.com/library/ios/#documentation/DeveloperTools/Conceptual/WhatsNewXcode/Articles/xcode_4_3.html) the ``/Developer`` directory that has historically been used for development tools on OS X.  Because of this, the Wx module necessary for Slic3r fails to install. In order to install Xcode so that Slic3r and its dependencies will build correctly, follow these steps:
 
 * Download and install [Xcode 4.3](https://developer.apple.com/xcode/) from the Mac App Store
 * Launch Xcode.app
