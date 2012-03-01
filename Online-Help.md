@@ -82,7 +82,7 @@
     </tr>
     <tr>
       <td><a id="first_layer_height_ratio_label"/><strong>First Layer Height Ratio</strong></td>
-      <td><a id="first_layer_height_ratio_description"/>This defines the ratio (percentage) at wich the first layer will be printed</td>
+      <td><a id="first_layer_height_ratio_description"/>This defines the ratio (percentage) at which the first layer will be printed</td>
       <td><a id="first_layer_height_ratio_example"/>A ratio of 0.75 with layer height set at 0.4mm would mean a first layer printed at 0.3mm</td>
       <td><a id="first_layer_height_ratio_default"/>1 (100%)</td>
     </tr>
@@ -224,7 +224,7 @@
     <tr>
       <td><a id="nozzle_diameter_label"/><strong>Nozzle Diameter</strong></td>
       <td><a id="nozzle_diameter_description"/>The diameter of the nozzle you use</td>
-      <td><a id="nozzle_diameter_example"/>0.5 means that your nozzle has a 0.5mm hole in it where the plastic it extruded from</td>
+      <td><a id="nozzle_diameter_example"/>0.5 means that your nozzle has a 0.5mm hole in it where the plastic is extruded from</td>
       <td><a id="nozzle_diameter_default"/>0.5 (mm)</td>
     </tr>
     <tr>
