@@ -5,6 +5,7 @@ There are two ways to install the necessary command line tools (git, cc, ...) fo
 
 ### Installing Xcode + Command Line Tools
 One option is to install the full, graphical Xcode IDE (version 4.3 or later), which includes an option to install the necessary command line tools:
+
 * Download and install [Xcode 4.3](https://developer.apple.com/xcode/) from the Mac App Store
 * Launch Xcode.app
 * Open Preferences and install the Command Line Tools from the Downloads tab
