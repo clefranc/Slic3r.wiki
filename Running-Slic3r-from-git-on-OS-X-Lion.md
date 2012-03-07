@@ -1,13 +1,17 @@
-Xcode 4.3 [removed](https://developer.apple.com/library/ios/#documentation/DeveloperTools/Conceptual/WhatsNewXcode/Articles/xcode_4_3.html) the ``/Developer`` directory that has historically been used for development tools on OS X.  Because of this, the Wx module necessary for Slic3r fails to install. In order to install Xcode so that Slic3r and its dependencies will build correctly, follow these steps:
+This page contains instructions on how to run the latest Slic3r from git on Apple OS X Lion. Following these instructions are **not** needed for running the binary releases of Slic3r for OS X available from [slic3r.org](http://slic3r.org/).
 
+## Installing the necessary command line tools
+There are two ways to install the necessary command line tools (git, cc, ...) for installing Slic3r and its dependencies on OS X Lion. Both require creating a free Apple ID.
+
+### Installing Xcode + Command Line Tools
+One option is to install the full, graphical Xcode IDE (version 4.3 or later), which includes an option to install the necessary command line tools:
 * Download and install [Xcode 4.3](https://developer.apple.com/xcode/) from the Mac App Store
 * Launch Xcode.app
 * Open Preferences and install the Command Line Tools from the Downloads tab
 
-Next, execute the following steps to create the needed ``/Developer`` symlinks:
-
-    sudo ln -s /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer /Developer
-    sudo ln -s /Applications/Xcode.app/Contents/Developer/Tools /Developer/Tools
+### Installing the stand-alone Command Line Tools
+Another option is to install the stand-alone Command Line Tools for Xcode:
+* Download and install [Command Line Tools for Xcode](http://developer.apple.com/downloads)
 
 ## Installing Slic3r dependencies as root
 To install the Slic3r dependencies as root, execute the following steps:
