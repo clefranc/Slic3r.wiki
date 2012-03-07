@@ -7,3 +7,15 @@ See [this page](http://juerd.nl/site.plp/perlstyle) for a good and comprehensive
 * A hexagonal infill pattern.
 
 * Perl bindings for the Boost.Geometry library
+
+* Logic for hollow objects
+
+* Better support material
+
+* Dual extruders
+
+* Auto-plating
+
+* GUI with preview
+
+* Calibration wizard
