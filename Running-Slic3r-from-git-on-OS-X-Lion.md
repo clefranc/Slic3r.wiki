@@ -12,6 +12,7 @@ One option is to install the full, graphical Xcode IDE (version 4.3 or later), w
 
 ### Installing the stand-alone Command Line Tools
 Another option is to install the stand-alone Command Line Tools for Xcode:
+
 * Download and install [Command Line Tools for Xcode](http://developer.apple.com/downloads)
 
 ## Installing Slic3r dependencies as root
