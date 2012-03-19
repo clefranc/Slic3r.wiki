@@ -43,3 +43,8 @@ Your environment is now set up for installing perl modules under ``~/perl5/`` (t
 An easy way to update only your locally installed modules is to parse the output of ``perldoc perllocal`` and pass the names of the locally installed modules to ``cpan -i``:
 
     perldoc -t perllocal | grep Module | sed -e 's/^.* "Module" //' | xargs cpan -i
+
+## Growl support
+In order for Slic3r to use [Growl](http://growl.info/) you need to install the ``Growl::GNTP`` module:
+
+    cpan Growl::GNTP
