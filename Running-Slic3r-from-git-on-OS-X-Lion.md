@@ -38,3 +38,8 @@ Your environment is now set up for installing perl modules under ``~/perl5/`` (t
     cd Slic3r
     perl Build.PL
     cpan Wx
+
+### Updating locally installed modules
+An easy way to update only your locally installed modules is to parse the output of ``perldoc perllocal`` and pass the names of the locally installed modules to ``cpan -i``:
+
+    perldoc -t perllocal | grep Module | sed -e 's/^.* "Module" //' | xargs cpan -i
