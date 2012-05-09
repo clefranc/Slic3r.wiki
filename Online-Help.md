@@ -117,7 +117,7 @@
     <tr>
       <td><a id="skirt_height_label"/><strong>Skirt Height (Layers)</strong></td>
       <td><a id="skirt_height_description"/>The amount of layers that the skirt will be printed for</td>
-      <td><a id="skirt_height_example"/>5 would mean the the skirt is printed for the first 5 layers of the object</td>
+      <td><a id="skirt_height_example"/>5 would mean the skirt is printed for the first 5 layers of the object</td>
       <td><a id="skirt_height_default"/>1</td>
 </table>  
 
