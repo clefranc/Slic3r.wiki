@@ -20,9 +20,9 @@ You can now close the citrusperl utilities.
 
 ```
 Navigate to <pathtocitrus>\CitrusPerl\bin\citrusterm.bat
-This will open the command window
-```
 
+```
+This will open the command window.
 Now cd to the directory where you want to install your Slic3r repository (it could be under your Documents directory, for example) and continue copying and pasting the following commands:
 
 ```
