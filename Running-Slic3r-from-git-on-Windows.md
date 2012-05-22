@@ -5,19 +5,23 @@
 * Open the command prompt and cd to the directory where you downloaded the CitrusPerl installer. Then type:
 
 ```
-citrusperl-msw-x86-5-14-r12 -d C:\dev
-```
+\bin\citrusutils.exe
 
-where you must change `citrusperl-msw-x86-5-14-r12` to the name of the file you downloaded.
-
-Then you can just copy and paste the following lines as they're written here:
 
 ```
-C:\dev\CitrusPerl\x86\5-14\bin\relocateperl
-C:\dev\CitrusPerl\bin\citrusterm32
-```
+(If this does not work, it is possible to open it by browsing to the directory and double clicking it)
 
-Note that citrusterm32 opens a terminal where all perl/cpan paths are setup correctly. Don't exit from this terminal, otherwise you'll need to run citrusterm32 again before issueing the following commands.
+A window called citrusutils will be opened.
+Click the "Set GCC" button to set the GCC compiler.
+Select "Download the binary MinGW distribution used to build this Perl and click Ok.
+It will now start downloading the compiler.
+Select the Folder where you would like to install the compiler and click Ok.
+You can now close the citrusperl utilities.
+
+```
+Navigate to <pathtocitrus>\CitrusPerl\bin\citrusterm.bat
+This will open the command window
+```
 
 Now cd to the directory where you want to install your Slic3r repository (it could be under your Documents directory, for example) and continue copying and pasting the following commands:
 
