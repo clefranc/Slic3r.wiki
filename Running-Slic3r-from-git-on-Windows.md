@@ -2,7 +2,7 @@
 
 * Download CitrusPerl **5.14** (preferred over 5.12) from http://www.citrusperl.com/download.html
 
-* Open the command prompt and cd to the directory where you downloaded the CitrusPerl installer. Then type:
+* Open the command prompt and cd to the directory where you downloaded the CitrusPerl installer (It is recommended to extract it to "C:\dev\CitrusPerl". Then type:
 
 ```
 \bin\citrusutils.exe
@@ -19,11 +19,14 @@ Select the Folder where you would like to install the compiler and click Ok.
 You can now close the citrusperl utilities.
 
 ```
-Navigate to <pathtocitrus>\CitrusPerl\bin\citrusterm.bat
+Navigate to <the path where you installed citrusperl>\CitrusPerl\bin\citrusterm.bat
+
+(it might be called citrusterm32.bat if you downloaded the 32-bit version)
 
 ```
 (Again, you can also open it by double clicking it)
 This will open the command window.
+You will need to open this command window every time you want to open slic3r!
 Now cd to the directory where you want to install your Slic3r repository (it could be under your Documents directory, for example) and continue copying and pasting the following commands:
 
 ```
