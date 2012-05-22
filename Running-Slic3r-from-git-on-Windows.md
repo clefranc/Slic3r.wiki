@@ -2,14 +2,12 @@
 
 * Download CitrusPerl **5.14** (preferred over 5.12) from http://www.citrusperl.com/download.html
 
-* Open the command prompt and cd to the directory where you downloaded the CitrusPerl installer (It is recommended to extract it to "C:\dev\CitrusPerl". Then type:
+* Open the command prompt and cd to the directory where you downloaded the CitrusPerl installer (Choose a reasonable place, like `C:\dev\CitrusPerl`, as you won't be able to move it after the installation. Then type:
 
 ```
-\bin\citrusutils.exe
-
-
+C:\dev\CitrusPerl\bin\citrusutils.exe
 ```
-(If this does not work, it is possible to open it by browsing to the directory and double clicking it)
+(You can also launch it by browsing to its directory and double clicking it.)
 
 A window called citrusutils will be opened.
 Click the "Set GCC" button to set the GCC compiler.
@@ -18,15 +16,15 @@ It will now start downloading the compiler.
 Select the Folder where you would like to install the compiler and click Ok.
 You can now close the citrusperl utilities.
 
+Now type:
 ```
-Navigate to <the path where you installed citrusperl>\CitrusPerl\bin\citrusterm.bat
-
-(it might be called citrusterm32.bat if you downloaded the 32-bit version)
-
+C:\dev\CitrusPerl\bin\citrusterm.bat
 ```
+(it might be called `citrusterm32.bat` if you downloaded the 32-bit version)
 (Again, you can also open it by double clicking it)
-This will open the command window.
-You will need to open this command window every time you want to open slic3r!
+
+The `citrusterm.bat` command opens a prompt with the `perl` paths correctly set.
+You will need to open a `citrusterm` terminal every time you want to launch Slic3r!
 Now cd to the directory where you want to install your Slic3r repository (it could be under your Documents directory, for example) and continue copying and pasting the following commands:
 
 ```
@@ -36,7 +34,8 @@ perl Makefile.PL
 dmake
 dmake install
 cd ..
-cpan Capture::Tiny JSON ExtUtils::CppGuess Module::Build::WithXSpp Math::Geometry::Voronoi Boost::Geometry::Utils Class::XSAccessor
+cpan JSON App::cpanminus
+cpanm Moo Math::Clipper Math::Geometry::Voronoi Boost::Geometry::Utils Class::XSAccessor Math::ConvexHull Math::PlanePath
 git clone git://github.com/alexrj/Slic3r.git
 cd Slic3r
 perl Build.PL
