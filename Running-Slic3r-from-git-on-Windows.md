@@ -1,6 +1,7 @@
 * Install git if you don't have already (http://code.google.com/p/msysgit/downloads/list?can=3&q=official+Git). Choose to run git from Windows prompt (adjust path environment) instead of git Bash. Line ending conversions don't matter, choose the default.
 
 * Download CitrusPerl **5.14** (preferred over 5.12) from http://www.citrusperl.com/download.html
+ (note that a CitrusPerl package with all Slic3r dependencies preinstalled can be downloaded at http://dl.slic3r.org/citrusperlforslic3rperl-standard-51402-20903-msw-x86-014.zip)
 
 * Open the command prompt and cd to the directory where you downloaded the CitrusPerl installer (Choose a reasonable place, like `C:\dev\CitrusPerl`, as you won't be able to move it after the installation. Then type:
 
