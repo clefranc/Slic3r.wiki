@@ -4,7 +4,7 @@ See [this page](http://juerd.nl/site.plp/perlstyle) for a good and comprehensive
 
 * <strike>An algorithm for [[Skeletonization]] of thin polygons. We need this for thin walls and other things. This could be the port of an existing algorithm or an original idea.</strike>
 
-* A hexagonal infill pattern.
+* <strike>A hexagonal infill pattern.</strike>
 
 * Perl bindings for the Boost.Geometry library
 
