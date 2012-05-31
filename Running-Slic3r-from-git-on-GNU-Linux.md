@@ -28,7 +28,6 @@ cd src
 
 Then get Slic3r:
 
-
 ```` bash
 git clone https://github.com/alexrj/Slic3r.git
 cd Slic3r
@@ -46,7 +45,8 @@ sudo apt-get install libwx-perl
 
 The command to install all of the dependencies through `cpanm` is: (assuming `cpanminus` was in your repositories)
 ```` bash
-sudo cpanm --install Boost::Geometry::Utils Math::Clipper Math::ConvexHull Math::Geometry::Voronoi Math::PlanePath Moo Wx Growl::GNTP
+sudo cpanm --install Boost::Geometry::Utils Math::Clipper \
+    Math::ConvexHull Math::Geometry::Voronoi Math::PlanePath Moo Wx Growl::GNTP
 ````
 
 If you had to manually download the `cpanm` script, replace `cpanm` with `./cpanm` in the command above.
