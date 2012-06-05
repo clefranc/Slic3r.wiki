@@ -8,7 +8,7 @@ See [this page](http://juerd.nl/site.plp/perlstyle) for a good and comprehensive
 
 * Perl bindings for the Boost.Geometry library
 
-* Logic for hollow objects
+* Logic for hollow objects [spiralize]
 
 * Better support material
 
