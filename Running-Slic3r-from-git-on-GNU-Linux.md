@@ -70,11 +70,11 @@ Slic3r can now be run:
 
 ### openSUSE package equivalents
 
-zypper install curl
+`zypper install curl
 zypper install perl-Wx
 zypper install cpanm
 sudo cpanm --install Boost::Geometry::Utils Math::Clipper \
-    Math::ConvexHull Math::Geometry::Voronoi Math::PlanePath Moo Wx Growl::GNTP
+    Math::ConvexHull Math::Geometry::Voronoi Math::PlanePath Moo Wx Growl::GNTP`
 
 
 
