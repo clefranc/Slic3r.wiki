@@ -15,14 +15,6 @@ Another option is to install the stand-alone Command Line Tools for Xcode:
 
 * Download and install [Command Line Tools for Xcode](http://developer.apple.com/downloads)
 
-## Installing Slic3r dependencies as root
-To install the Slic3r dependencies as root, execute the following steps:
-
-    git clone git://github.com/alexrj/Slic3r
-    cd Slic3r
-    sudo perl Build.PL
-    sudo cpan Wx
-
 ## Installing Slic3r dependencies as non-root
 To install the Slic3r dependencies as non-root, first download and unpack [local::lib](http://search.cpan.org/dist/local-lib/) and execute the following commands within the newly unpacked local-lib directory:
 
@@ -48,3 +40,11 @@ An easy way to update only your locally installed modules is to parse the output
 In order for Slic3r to use [Growl](http://growl.info/) you need to install the ``Growl::GNTP`` module:
 
     cpan Growl::GNTP
+
+## Installing Slic3r dependencies as root
+To instead install the Slic3r dependencies as root, execute the following steps:
+
+    git clone git://github.com/alexrj/Slic3r
+    cd Slic3r
+    sudo perl Build.PL
+    sudo cpan Wx
