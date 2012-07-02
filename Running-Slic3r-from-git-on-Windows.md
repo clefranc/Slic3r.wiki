@@ -29,13 +29,8 @@ You will need to open a `citrusterm` terminal every time you want to launch Slic
 Now cd to the directory where you want to install your Slic3r repository (it could be under your Documents directory, for example) and continue copying and pasting the following commands:
 
 ```
-git clone git://github.com/alexrj/Math-Libm.git
-cd Math-Libm
-perl Makefile.PL
-dmake
-dmake install
-cd ..
 cpan JSON App::cpanminus
+cpanm https://github.com/alexrj/Math-Libm/tarball/master
 cpanm Moo Math::Clipper Math::Geometry::Voronoi Boost::Geometry::Utils Class::XSAccessor Math::ConvexHull Math::PlanePath
 git clone git://github.com/alexrj/Slic3r.git
 cd Slic3r
