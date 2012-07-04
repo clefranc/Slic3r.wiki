@@ -17,16 +17,7 @@ sudo apt-get install curl
 curl -L http://cpanmin.us | perl - --sudo App::cpanminus
 ````
 
-## Clone the git repository
-
-You might want to change into a special directory that holds any source code you download:
-
-````bash
-mkdir src
-cd src
-````
-
-Then get Slic3r:
+## Get Slic3r
 
 ```` bash
 git clone https://github.com/alexrj/Slic3r.git
@@ -47,17 +38,6 @@ The command to install all of the dependencies through `cpanm` is: (assuming `cp
 ```` bash
 sudo cpanm --install Boost::Geometry::Utils Math::Clipper \
     Math::ConvexHull Math::Geometry::Voronoi Math::PlanePath Moo Wx Growl::GNTP
-````
-
-If you had to manually download the `cpanm` script, replace `cpanm` with `./cpanm` in the command above.
-
-## Build Slic3r
-
-Now that the dependencies are set, go ahead and build Slic3r
-
-```` bash
-perl Build.PL
-./Build
 ````
 
 ## Running Slic3r
