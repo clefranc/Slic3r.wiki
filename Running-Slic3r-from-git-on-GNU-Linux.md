@@ -34,7 +34,7 @@ If your package manager has a version of `Wx` >= `0.9901` you could replace that
 sudo apt-get install libwx-perl
 ````
 
-The command to install all of the dependencies through `cpanm` is: (assuming `cpanminus` was in your repositories)
+The command to install all of the dependencies through `cpanm` is:
 ```` bash
 sudo cpanm Boost::Geometry::Utils Math::Clipper \
     Math::ConvexHull Math::Geometry::Voronoi Math::PlanePath Moo Wx Growl::GNTP
