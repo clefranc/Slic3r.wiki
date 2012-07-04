@@ -10,11 +10,11 @@ sudo apt-get install git build-essential libgtk2.0-dev libwxgtk2.8-dev libwx-per
 sudo apt-get install cpanminus
 ````
 
-There is a fair chance that your distribution will not have the cpanminus package, so you can download that script like so:
+There is a fair chance that your distribution will not have the cpanminus package. In that case, just install it with these two commands:
 
 ```` bash
 sudo apt-get install curl
-curl -L http://cpanmin.us -o cpanm
+curl -L http://cpanmin.us | perl - --sudo App::cpanminus
 ````
 
 ## Clone the git repository
