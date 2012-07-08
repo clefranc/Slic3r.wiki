@@ -44,7 +44,7 @@ After that you're ready to launch Slic3r by typing:
 ```
 perl slic3r.pl
 ```
-To start slic3r with a single click You should create a shortcut with a target that shows to the full paths of  the "wperl.exe" file and then your slicer.pl file.
+To start slic3r with a single click You should create a shortcut with a target that shows to the full path of  the "wperl.exe" file and then the full path to Your "slicer.pl" file.
 Mine looks like this.
 ```
 C:\dev\CitrusPerl\bin\wperl.exe C:\Users\YourUsername\Documents\GitHub\Slic3r\slic3r.pl
