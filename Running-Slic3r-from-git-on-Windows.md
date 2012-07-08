@@ -38,7 +38,7 @@ perl Build.PL
 ```
 If You get an error (in Win7 probably) "Can't write to cpanm home '/.cpanm': You should fix it with chown/chmod first."
 You need to do this: You have to Shift-Right-click on the C: drive and click "Open Command Window Here" from the drop down list. Then in the command window type "mkdir .cpanm". You can close the command window and continue the install.
-------
+
 After that you're ready to launch Slic3r by typing:
 
 ```
