@@ -10,9 +10,9 @@
 ## External documentation
 
 * RichRap's Slic3r Tutorials (Slic3r is Nicer)
-    * [Part 1 - Calibration and beginning steps](http://richrap.blogspot.com/2012/01/slic3r-is-nicer-part-1-settings-and.html). Every new user should start here if you haven't calibrated your printer!
-    * [Part 2 - More settings and examples](http://richrap.blogspot.com/2012/01/slic3r-is-nicer-part-2-filament-and.html)
-    * [Part 3 - How low can you go?](http://richrap.blogspot.com/2012/01/slic3r-is-nicer-part-3-how-low-can-you.html)
+    * [Part 1 - Calibration and beginning steps](http://richrap.blogspot.com/2012/01/slic3r-is-nicer-part-1-settings-and.html) - Every new user should start here if you haven't calibrated your printer!
+    * [Part 2 - More settings and examples](http://richrap.blogspot.com/2012/01/slic3r-is-nicer-part-2-filament-and.html) - Tips for filaments settings and getting good print results
+    * [Part 3 - How low can you go?](http://richrap.blogspot.com/2012/01/slic3r-is-nicer-part-3-how-low-can-you.html) - Small layers in Slic3r
 * [Fill pattern screenshots](http://captain-slow.dk/2011/12/29/slic3r-fill-options/) - Screenshots showing available fill patterns (from blddk's blog)
 * [Teaching Slic3r to remember your settings](http://brazenartifice.wordpress.com/2011/12/05/teaching-slic3r-to-remember-your-settings/)
 * [Creating droplets for drag & drop slicing](http://replibot.blogspot.com/2012/01/drag-and-drop-slic3ring.html)
