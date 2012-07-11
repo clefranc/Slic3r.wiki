@@ -2,15 +2,15 @@
 
 ## Official documentation
 
-* [Online Help](https://github.com/alexrj/Slic3r/wiki/Online-help) - Descriptions and examples of the Slic3r options
+* [[Online Help|Online-help]] - Descriptions and examples of the Slic3r options
 
 * [README](https://github.com/alexrj/Slic3r/blob/master/README.markdown) - Covers command line usage and some FAQ
 
-* [Better .stl creation](https://github.com/alexrj/Slic3r/wiki/better_stl) - Tips for creating better .stl models
+* [[Better .stl creation|better_stl]] - Tips for creating better .stl models
 
 ## External documentation
 
-* **[RichRap's Slic3r Tutorials (Slic3r is Nicer)](http://richrap.blogspot.com/2012/01/slic3r-is-nicer-part-1-settings-and.html)**
+* RichRap's Slic3r Tutorials (Slic3r is Nicer)
     * [Part 1 - Calibration and beginning steps](http://richrap.blogspot.com/2012/01/slic3r-is-nicer-part-1-settings-and.html). Every new user should start here if you haven't calibrated your printer!
     * [Part 2 - More settings and examples](http://richrap.blogspot.com/2012/01/slic3r-is-nicer-part-2-filament-and.html)
     * [Part 3 - How low can you go?](http://richrap.blogspot.com/2012/01/slic3r-is-nicer-part-3-how-low-can-you.html)
