@@ -1,3 +1,7 @@
+Need help running Slic3r? A selection of official and unofficial documents to get you started are listed in the [[Documentation]].
+
+## Development
+Trying to get Slic3r running from GIT? Instructions for getting the dependencies installed are available for [[OS X Lion|Running Slic3r from git on OS X Lion]], [[GNU/Linux|Running Slic3r from git on GNU Linux]] and [[Windows|https://github.com/alexrj/Slic3r/wiki/Running-Slic3r-from-git-on-Windows]].
+
 If you want to contribute to the Slic3r development, checkout the [[TODO]] page which lists tasks available for contributors.
 
-[Documentation](https://github.com/alexrj/Slic3r/wiki/Documentation) -  [Online Help](https://github.com/alexrj/Slic3r/wiki/Online-Help) and helpful links to get started
