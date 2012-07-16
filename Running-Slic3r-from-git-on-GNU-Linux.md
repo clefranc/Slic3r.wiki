@@ -5,7 +5,7 @@ The commands to install some of the packages are aimed at Debian/Ubuntu (apt-bas
 Install the following packages:
 
 ```` bash
-sudo apt-get install git build-essential libgtk2.0-dev libwxgtk2.8-dev libwx-perl libmodule-build-perl libgtk2-notify-perl
+sudo apt-get install git build-essential libgtk2.0-dev libwxgtk2.8-dev libwx-perl libmodule-build-perl libnet-dbus-perl
 
 sudo apt-get install cpanminus
 ````
@@ -55,5 +55,5 @@ zypper install curl
 zypper install perl-Wx
 zypper install cpanm
 sudo cpanm Boost::Geometry::Utils Math::Clipper \
-    Math::ConvexHull Math::Geometry::Voronoi Math::PlanePath Moo Wx Gtk2::Notify
+    Math::ConvexHull Math::Geometry::Voronoi Math::PlanePath Moo Wx Net::DBus
 ````
