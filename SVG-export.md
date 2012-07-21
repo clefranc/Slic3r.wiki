@@ -1,0 +1,3 @@
+...to be written...
+
+[Gary Hodgson](http://garyhodgson.com/reprap/) wrote a [great tool](http://garyhodgson.github.com/slic3rsvgviewer/) to preview the SVG files exported by Slic3r.
