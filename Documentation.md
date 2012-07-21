@@ -6,6 +6,13 @@
 * [README](https://github.com/alexrj/Slic3r/blob/master/README.markdown) - Covers command line usage and some FAQ
 * [[Better .stl creation|better_stl]] - Tips for creating better .stl models
 * [[Writing post processing scripts]] - Hints for writing and invoking post-processing scripts
+* [[Calibration]]
+* [[SVG export]]
+
+* Using Slic3r development version from git
+    * [[Running Slic3r from git on GNU Linux]]
+    * [[Running Slic3r from git on OS X Lion]]
+    * [[Running Slic3r from git on Windows]]
 
 ## External documentation
 
