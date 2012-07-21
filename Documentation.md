@@ -9,6 +9,7 @@
 * [[Quick guide to writing good bug reports]]
 * [[Calibration]]
 * [[SVG export]]
+* [[Automatic extra perimeters]]
 
 * Using Slic3r development version from git
     * [[Running Slic3r from git on GNU Linux]]
