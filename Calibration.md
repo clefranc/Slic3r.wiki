@@ -1,4 +1,4 @@
-# Calibration
+#Calibration
 
 A way to calibrate is to print a single wall object, (like the ones that come with sfact.. e.g. _40x10.stl)
 
@@ -8,7 +8,7 @@ A way to calibrate is to print a single wall object, (like the ones that come wi
 
 * Set your Extrusion Multiplier to 1 before beginning this process
 
-* Print the _40x10.STL file.
+* Print the [_40x10.STL](https://github.com/ahmetcemturan/SFACT/blob/master/calibration/_40x10.STL) file.
 
 * Open the Gcode file and look for the value for single wall width.  Take a note.
 
