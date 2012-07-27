@@ -28,8 +28,7 @@ Your environment is now set up for installing perl modules under ``~/perl5/`` (t
 
     git clone git://github.com/alexrj/Slic3r
     cd Slic3r
-    perl Build.PL
-    cpan Wx
+    perl Build.PL # Answer yes to installing Growl::GNTP and Wx, no to installing Net::DBus
 
 ### Updating locally installed modules
 An easy way to update only your locally installed modules is to parse the output of ``perldoc perllocal`` and pass the names of the locally installed modules to ``cpan -i``:
@@ -37,14 +36,13 @@ An easy way to update only your locally installed modules is to parse the output
     perldoc -t perllocal | grep Module | sed -e 's/^.* "Module" //' -e 's/-/::/g' | sort | uniq | xargs cpan -i
 
 ## Growl support
-In order for Slic3r to use [Growl](http://growl.info/) you need to install the ``Growl::GNTP`` module:
+In order for Slic3r to use [Growl](http://growl.info/) you need to install the suggested ``Growl::GNTP`` module. If you neglected to install it when running `perl Build.PL`, install it by executing the following:
 
     cpan Growl::GNTP
 
 ## Installing Slic3r dependencies as root
-To instead install the Slic3r dependencies as root, execute the following steps:
+To instead install the Slic3r dependencies as root (not recommended), execute the following steps:
 
     git clone git://github.com/alexrj/Slic3r
     cd Slic3r
-    sudo perl Build.PL
-    sudo cpan Wx
+    sudo perl Build.PL # Answer yes to installing Growl::GNTP and Wx, no to installing Net::DBus
