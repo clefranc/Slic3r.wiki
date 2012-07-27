@@ -3,10 +3,10 @@ Slic3r in source code form could be run with Perl and its dependencies installed
 You need to Get the source, install Perl, its dependencies to get Slic3r runs. The steps are outlined below.
 
 # Getting the source
-You could download the zipped source from the github. For this you just download and extract them anywhere you want. You don't need to install any Git software.
+You could download the zipped source from the github. For this, you just download and extract them anywhere you want. You don't need to install any Git software.
 If you want to participate in the development or hacking the code, (1) install git if you don't have already, and (2) clone the repository.
 
-## Install Git for Windows
+## Installing Git for Windows
 Git was developed as a Linux kernel development tools, and it has evolved to have a several Windows ports. Install either one of the following:
  * [GitHub for Windows](http://windows.github.com/) Simplified and GUI tools developed by GitHub team.
  * [TortoiseGit](https://code.google.com/p/tortoisegit/) GUI with shell integration. UI inspired by TortoiseSvn.
@@ -14,9 +14,9 @@ Git was developed as a Linux kernel development tools, and it has evolved to hav
 
 If asked, choose to run git from Windows prompt (adjust path environment) instead of git Bash. Line ending conversions don't matter, choose the default.
 
-## Clone the source
-It boils down this git clone command: `git clone git://github.com/alexrj/Slic3r.git`
-The GUI counterparts provide their own way to start working with a repo, but at the end it's doing a clone. Consults the corresponding help documents.
+## Cloning the source
+It all boils down to this git clone command: `git clone git://github.com/alexrj/Slic3r.git`
+The GUI counterparts provide their own way to start working with a repo, but at the end of the day it's doing a clone. Consults the corresponding help documents.
 
 # Installing a Perl for Windows
 
