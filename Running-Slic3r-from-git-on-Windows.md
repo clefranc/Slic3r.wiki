@@ -28,7 +28,6 @@ Strawberry Perl comes with the MinGW packaged in an MSI installer, and touch the
 
 ## Citrus Perl
 * Download CitrusPerl **5.14** (preferred over 5.12) from http://www.citrusperl.com/download.html
-  (note that a CitrusPerl package with all Slic3r dependencies preinstalled can be downloaded at http://dl.slic3r.org/citrusperlforslic3rperl-standard-51402-20903-msw-x86-014.zip)
 * Extract the zip to a folder. Choose a reasonable place, like `C:\dev\CitrusPerl`, as you won't be able to move it after the installation.
 * Run citrusutils.exe in `C:\dev\CitrusPerl\bin`
 * A window called citrusutils will be opened.
