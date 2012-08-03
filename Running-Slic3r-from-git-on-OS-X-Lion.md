@@ -1,4 +1,4 @@
-This page contains instructions on how to run the latest Slic3r from git on Apple OS X Lion. Following these instructions are **not** needed for running the binary releases of Slic3r for OS X available from [slic3r.org](http://slic3r.org/).
+This page contains instructions on how to run the latest Slic3r from git on Apple OS X Lion. Following these instructions are **not** needed for running the binary releases of Slic3r for OS X available from [slic3r.org](http://slic3r.org/). **Note for Mountain Lion Users:** Alien::wxWidgets 0.59 doesn't build under XCode 4.4, please see https://gist.github.com/3251572 for instructions.
 
 ## Installing the necessary command line tools
 There are two ways to install the necessary command line tools (git, cc, ...) for installing Slic3r and its dependencies on OS X Lion. Both require creating a free Apple ID.
