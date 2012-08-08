@@ -57,3 +57,12 @@ zypper install cpanm
 sudo cpanm Boost::Geometry::Utils Math::Clipper \
     Math::ConvexHull Math::Geometry::Voronoi Math::PlanePath Moo Wx Net::DBus
 ````
+
+### Fedora 17 package equivalents
+
+```` bash
+sudo yum install git curl gcc-c++ perl-Wx \ 
+    perl-Module-Build perl-Net-DBus perl-App-cpanminus perl-Moo
+sudo cpanm Boost::Geometry::Utils Math::Clipper \
+   Math::ConvexHull Math::Geometry::Voronoi Math::PlanePath parent
+````
