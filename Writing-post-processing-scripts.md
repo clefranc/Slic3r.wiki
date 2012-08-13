@@ -32,3 +32,6 @@ Using `perl -i` it is easy to make a script for modifying the G-code file in-pla
          # modify $_ here before printing
          print;
     }
+##Windows Error(s)
+
+If you are getting a `can't do inplace edit without backup` error when specifying the post-process script, try adding `$^I = '.bak';` before the while loop. This will create a backup file of the generated G-Code file. Windows does not like to have two scripts creating and/or accessing a single file at once, so a backup is needed. This is a quick hack that might be obsoleted in future versions.
