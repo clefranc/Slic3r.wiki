@@ -3,7 +3,7 @@ Did you encounter an issue with using Slic3r? Fear not! This guide will help you
 There is a good chance that the issue, you have encountered, is already reported. Please check the [list of reported issues](https://github.com/alexrj/Slic3r/issues) before creating a new issue report. If you find an existing issue report, feel free to add further information to that report.
 
 If possible, please include the following information when [reporting an issue](https://github.com/alexrj/Slic3r/issues/new):
-* Slic3r version (See the About dialog or, if running from git, include the git commit ID from `git rev-parse HEAD` in your bug report)
+* Slic3r version (See the about dialog for the version number. If running from git, please include the git commit ID from `git rev-parse HEAD` also.)
 * Operating system type + version
 * Steps to reproduce the issue, including:
     * Command line parameters used, if any
