@@ -14,7 +14,7 @@
 
 * Using Slic3r development version from git
     * [[Running Slic3r from git on GNU Linux]]
-    * [[Running Slic3r from git on OS X Lion]]
+    * [[Running Slic3r from git on OS X]]
     * [[Running Slic3r from git on Windows]]
 
 ## External documentation
