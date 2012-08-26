@@ -1,12 +1,12 @@
-This page contains instructions on how to run the latest Slic3r from git on Apple OS X Lion. Following these instructions are **not** needed for running the binary releases of Slic3r for OS X available from [slic3r.org](http://slic3r.org/). **Note for Mountain Lion Users:** Alien::wxWidgets 0.59 doesn't build under XCode 4.4, please see https://gist.github.com/3251572 for instructions.
+This page contains instructions on how to run the latest Slic3r from git on Apple OS X. The instructions have been verified to work on OS X Lion (10.7) and OS X Mountain Lion (10.8). Please notice that following these instructions are **not** needed for running the binary releases of Slic3r for OS X available from [slic3r.org](http://slic3r.org/).
 
 ## Installing the necessary command line tools
-There are two ways to install the necessary command line tools (git, cc, ...) for installing Slic3r and its dependencies on OS X Lion. Both require creating a free Apple ID.
+There are two ways to install the necessary command line tools (git, cc, ...) for installing Slic3r and its dependencies on OS X. Both require creating a free Apple ID.
 
 ### Installing Xcode + Command Line Tools
 One option is to install the full, graphical Xcode IDE (version 4.3 or later), which includes an option to install the necessary command line tools:
 
-* Download and install [Xcode 4.3](https://developer.apple.com/xcode/) from the Mac App Store
+* Download and install [Xcode](https://developer.apple.com/xcode/) from the Mac App Store
 * Launch Xcode.app
 * Open Preferences and install the Command Line Tools from the Downloads tab
 
@@ -24,7 +24,7 @@ To install the Slic3r dependencies as non-root, first download and unpack [local
     cd
     source ~/.bashrc
 
-Your environment is now set up for installing perl modules under ``~/perl5/`` (the above instructions assume you are using ``/bin/bash`` as your shell, please see the local::lib [documentation](http://search.cpan.org/dist/local-lib/lib/local/lib.pm) for csh instructions). Next, execute the following commands to install the Slic3r dependencies:
+Your environment is now set up for installing perl modules under ``~/perl5/`` (the above instructions assume you are using ``/bin/bash`` as your shell, please see the local::lib [documentation](http://search.cpan.org/dist/local-lib/lib/local/lib.pm) for csh/zsh instructions). Next, execute the following commands to install the Slic3r dependencies:
 
     git clone git://github.com/alexrj/Slic3r
     cd Slic3r
