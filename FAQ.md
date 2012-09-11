@@ -2,16 +2,16 @@ This is a list of frequently asked questions - and answers - regarding Slic3r.
 
 ## Configuration
 
-### Save Preset? Export Config? Load Config? I'm confused...
-Slic3r version 0.9.0 introduced a new way of handling configuration which makes it easier to reuse e.g. a given filament configuration with e.g. multiple different printers. The new configuration system separates the settings for printing, filament and printer configuration in separate _presets_. To save a given _preset_, click on the small diskette button next to the _preset_ name under the given tab.
+### Q: Save Preset? Export Config? Load Config? I'm confused...
+A: Slic3r version 0.9.0 introduced a new way of handling configuration which makes it easier to reuse e.g. a given filament configuration with e.g. multiple different printers. The new configuration system separates the settings for printing, filament and printer configuration in separate _presets_. To save a given _preset_, click on the small diskette button next to the _preset_ name under the given tab.
 
 The old way of managing Slic3r configuration is still available under the ``File`` menu. Simply use ``Export Config...`` and ``Load Config...`` to export the current configuration from Slic3r and load it back in. This is especially useful for sharing configuration files with somebody else or for exporting a configuration file for use when calling Slic3r from the command-line using the ``--load`` parameter.
 
-### Where does Slic3r store its internal configuration files?
-Slic3r utilizes wxWidgets to store it's internal GUI configuration files. The exact location is platform-dependent and can be found by running ``slic3.pl --debug``. Normally, there is no reason to poke around in these files, as they are all managed through the Slic3r GUI. You should probably use ``Export Config...`` from the ``File`` menu instead.
+### Q: Where does Slic3r store its internal configuration files?
+A: Slic3r utilizes wxWidgets to store it's internal GUI configuration files. The exact location is platform-dependent and can be found by running ``slic3.pl --debug``. Normally, there is no reason to poke around in these files, as they are all managed through the Slic3r GUI. You should probably use ``Export Config...`` from the ``File`` menu instead.
 
-### How can I use Slic3r with Pronterface?
-There are basically two options. The simplest is to use Slic3r stand-alone and load the resulting G-code file directly into [Pronterface](https://github.com/kliment/Printrun).
+### Q: How can I use Slic3r with Pronterface?
+A: There are basically two options. The simplest is to use Slic3r stand-alone and load the resulting G-code file directly into [Pronterface](https://github.com/kliment/Printrun).
 
 If you're feeling more adventurous, you can have [Pronterface](https://github.com/kliment/Printrun) call the command-line Slic3r automatically when opening an STL file. To get this to work, you must first export the configuration, you wish to use with Pronterface, from Slic3r using ``Export Config...`` from the ``File`` menu. Next open ``Options`` from the ``Settings`` menu in Pronterface, and put the following under ``slicecommand``:
 
@@ -28,5 +28,5 @@ Replace ``slic3r.pl`` with the full path to the Slic3r executable and ``config.i
 Whenever you edit your Slic3r configuration from within Pronterface, remember to re-export it using the ``Export Config...`` from the ``File`` menu.
 
 ## Calibration
-### How come my prints are not dimensionally accurate?
-Have you calibrated Slic3r for your printer? If not, follow the steps outlined in the [[Calibration]] guide.
+### Q: How come my prints are not dimensionally accurate?
+A: Have you calibrated Slic3r for your printer? If not, follow the steps outlined in the [[Calibration]] guide.
