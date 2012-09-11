@@ -2,6 +2,7 @@
 
 ## Official documentation
 
+* [[Frequently Asked Questions|FAQ]]
 * [[Online Help|Online-help]] - Descriptions and examples of the Slic3r options
 * [README](https://github.com/alexrj/Slic3r/blob/master/README.markdown) - Covers command line usage and some FAQ
 * [[Better .stl creation|better_stl]] - Tips for creating better .stl models
