@@ -7,7 +7,7 @@ Slic3r version 0.9.0 introduced a new way of handling configuration which makes 
 
 The old way of managing Slic3r configuration is still available under the ``File`` menu. Simply use ``Export Config...`` and ``Load Config...`` to export the current configuration from Slic3r and load it back in. This is especially useful for sharing configuration files with somebody else or for exporting a configuration file for use when calling Slic3r from the command-line using the ``--load`` parameter.
 
-### Where does Slic3r store it's internal configuration files?
+### Where does Slic3r store its internal configuration files?
 Slic3r utilizes wxWidgets to store it's internal GUI configuration files. The exact location is platform-dependent and can be found by running ``slic3.pl --debug``. Normally, there is no reason to poke around in these files, as they are all managed through the Slic3r GUI. You should probably use ``Export Config...`` from the ``File`` menu instead.
 
 ### How can I use Slic3r with Pronterface?
