@@ -1,4 +1,4 @@
-Need help running Slic3r? A selection of official and unofficial documents to get you started are listed in the [[Documentation]].
+Need help running Slic3r? A selection of official and unofficial documents to get you started are listed in the [[Documentation]], but first check out the [[Frequently Asked Questions|FAQ]].
 
 Looking to report an issue with Slic3r? The [[Quick guide to writing good bug reports]] lists all you need to include in your issue report.
 
