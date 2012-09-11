@@ -26,3 +26,7 @@ Replace ``slic3r.pl`` with the full path to the Slic3r executable and ``config.i
     /Applications/Slic3r.app/Contents/MacOS/slic3r
 
 Whenever you edit your Slic3r configuration from within Pronterface, remember to re-export it using the ``Export Config...`` from the ``File`` menu.
+
+## Calibration
+### How come my prints are not dimensionally accurate?
+Have you calibrated Slic3r for your printer? If not, follow the steps outlined in the [[Calibration]] guide.
