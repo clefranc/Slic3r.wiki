@@ -29,6 +29,7 @@ Whenever you edit your Slic3r configuration from within Pronterface, remember to
 
 ### How can I specify a custom filename format for output G-code files?
 You can specify a filename format by using any of the config options.  Just enclose them in square brackets, and Slic3r will replace them upon exporting. The additional `[input_filename]` and `[input_filename_base]` options will be replaced by the input file name (in the second case, the `.stl` extension will be stripped).
+More available variables include `[timestamp]`, `[year]`, `[month]`, `[day]`, `[hour]`, `[minute]`, `[second]`, `[version]`. When using the graphical interface, `[print_preset]`, `[filament_preset]`, `[printer_preset]` will be available too.
 
 The default format is `[input_filename_base].gcode`, meaning that if you slice a `foo.stl` file, the output will be saved to `foo.gcode`.
 
