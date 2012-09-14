@@ -16,7 +16,7 @@ A way to calibrate is to print a single wall object, (like the ones that come wi
 
 * Now you have the theoretical Slic3r width and the measured width. **Square both values.  Divide the Theoretical Value square by the Measured value square.**  If You had prviously 1 in extrusion multiplier then just enter this value.  If You had some other value there before then multiply this value with the just obtained value and enter the Result into Extrusion multiplier.
 
-* Re-Print the Cube with the new value.  Remeasure.  It should be spot on.   If not You can iterate (repeat the process with the enetered value).
+* Re-Slic3e and Re-Print the file with the new value.  Remeasure.  It should be spot on.   If not You can iterate (repeat the process with the enetered value).
 
 Note:  You can interrupt and measure the print as soon as you feel the extrusion has stabilised (is printing consistently).
 
