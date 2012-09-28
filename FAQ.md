@@ -7,6 +7,9 @@ A: Slic3r version 0.9.0 introduced a new way of handling configuration which mak
 
 The old way of managing Slic3r configuration is still available under the `File` menu. Simply use `Export Config...` and `Load Config...` to export the current configuration from Slic3r and load it back in. This is especially useful for sharing configuration files with somebody else or for exporting a configuration file for use when calling Slic3r from the command-line using the `--load` parameter.
 
+### Q: I exported my configuration, but I get a warning saying I haven't saved it. Why?
+A: You said it: you exported the configuration, but you didn't save it into the built-in preset management system (see the question above). You're not required to save it. If you're comfortable with exported, monolithic, standalone config files (just like old Slic3r versions used), feel free to ignore the warning.
+
 ### Q: Where does Slic3r store its internal configuration files?
 A: Slic3r utilizes wxWidgets to store it's internal GUI configuration files. The exact location is platform-dependent and can be found by running `slic3.pl --debug`. Normally, there is no reason to poke around in these files, as they are all managed through the Slic3r GUI. You should probably use `Export Config...` from the `File` menu instead.
 
