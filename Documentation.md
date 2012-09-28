@@ -12,6 +12,7 @@
 * [[SVG export]]
 * [[Automatic extra perimeters]]
 * [ZSH Completion of Slic3r command line parameters](https://github.com/alexrj/Slic3r/blob/master/utils/zsh/README.markdown)
+* [[Multiple extruders]]
 
 * Using Slic3r development version from git
     * [[Running Slic3r from git on GNU Linux]]
