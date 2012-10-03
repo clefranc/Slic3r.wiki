@@ -1,5 +1,11 @@
 #Calibration
 
+***
+
+### First make sure You have calibrated Your E-steps..  (a good source: [Triffid hunters calibration guide](http://reprap.org/wiki/Triffid_Hunter%27s_Calibration_Guide))
+
+***
+
 A way to calibrate is to print a single wall object, (like the ones that come with sfact.. e.g. _40x10.stl)
 
 * Measure your filament and enter it (measure across multiple places using digital calipers and enter the average to 2 sig figs (2.8 or 1.7 respectfully)
