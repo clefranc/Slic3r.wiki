@@ -44,3 +44,20 @@ See below for more complex examples:
 ## Calibration
 ### Q: How come my prints are not dimensionally accurate?
 A: Have you calibrated Slic3r for your printer? If not, follow the steps outlined in the [[Calibration]] guide.
+
+## Advanced topics
+
+### Q: How can I enforce a volumetric limit for extrusion?
+A: If you found what the maximum reasonable extrusion rate your printer can do at a given temperature, you can send a command to your firmware to enforce a limit on it.
+
+There are 2 experimental methods to derive the max extrusion rate:
+1. print fast, and use live tuning via M221 until you see/feel the filament slipping in the extruder (easy on a standard UM, maybe more difficult on others, and it heavily depends on the extruder mechanism how much pressure it can deliver without slipping)
+2. extruder calibration routine (either manually in pronterface, or with some to-be-done tool): ask the user to heat up to a middle of the road temp (i.e. 210C for PLA), and push i.e. 20mm filament through the nozzle at a given speed (steps/sec or mm/sec), starting with i.e. 1mm/s, and ask the user "did you feel/see the filament slipping yet, Yes/No, if no, continue increasing the speed by 20%, and ask again. 'Yes" will indicate the max extrusion rate has been reached, and can be saved as mm^3/s, and be displayed as gr/h for user convenience.
+
+
+The `M203` command can be used to set the run-time flow rate limit. Just divide your volumetric extrusion limit by (d/2)^2*PI (where d is your filament diameter) and pass the result to `M203`. For example, if your limit is 15.6mm^3/sec, supposing you have a 2.9 filament you can send this to your machine:
+
+`M203 E2.36`
+
+Marlin will apply the limit and blend your moves so that no extrusion exceeds your max rate.
+You can easily include the `M203` command inside the Start G-code in Slic3r to have it automatically prepended to your prints. Note that the firmware uses this limit in a smart way, by blending all your speeds to match it.
