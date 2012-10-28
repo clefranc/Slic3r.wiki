@@ -10,6 +10,7 @@
 * [[Quick guide to writing good bug reports]]
 * [[Calibration]]
 * [[SVG export]]
+* [[Cooling]]
 * [[Automatic extra perimeters]]
 * [ZSH Completion of Slic3r command line parameters](https://github.com/alexrj/Slic3r/blob/master/utils/zsh/README.markdown)
 * [[Multiple extruders]]
