@@ -37,7 +37,7 @@ sudo apt-get install libwx-perl
 The command to install all of the dependencies through `cpanm` is:
 ```` bash
 sudo cpanm Boost::Geometry::Utils Math::Clipper \
-    Math::ConvexHull Math-ConvexHull-MonotoneChain Math::Geometry::Voronoi Math::PlanePath Moo Wx 
+    Math::ConvexHull Math::ConvexHull::MonotoneChain Math::Geometry::Voronoi Math::PlanePath Moo Wx 
 ````
 
 ## Running Slic3r
