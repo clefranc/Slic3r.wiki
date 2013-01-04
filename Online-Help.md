@@ -5,6 +5,7 @@
 <li><a href="#transform_section_label">Transform</a></li>
 <li><a href="#accuracy_section_label">Accuracy</a></li>
 <li><a href="#skirt_section_label">Skirt</a></li>
+<li><a href="#support_material_section_label">Support</a></li> 
 <li><a href="#print_settings_section_label">Print Settings</a></li>
 <li><a href="#retraction_section_label">Retraction</a></li>
 </ul>  
@@ -93,7 +94,7 @@
       <td><a id="infill_every_n_layers_default"/>1</td>
 </table>  
 
-## <a id="skirt_section_label"/>Skirt
+## <a id="skirt_section_label"/>Skirt and Brim
 
 <table>  
     <tr>
@@ -120,6 +121,41 @@
       <td><a id="skirt_height_example"/>5 would mean the skirt is printed for the first 5 layers of the object</td>
       <td><a id="skirt_height_default"/>1</td>
 </table>  
+
+## <a id="support_material_section_label"/>Support Material 
+
+<table> 
+    <tr> 
+      <td><em>Option</ed></td>
+      <td><em>Description</ed></td>
+      <td><em>Example</ed></td>
+      <td><em>Default</ed></td>
+    </tr> 
+    <tr> 
+     <td><a id="Overhang_threshold_label"/><strong>Overhang theshold</strong></td>
+      <td><a id="overhang_threshold_description"/>Threshold for overhangs in degrees</td>
+      <td><a id="overhang_threshold_example"/>45 is reasonable for most prints </td>
+      <td><a id="perimeters_default"/>45</td>
+    </tr>
+    <tr>
+      <td><a id="pattern_label"/><strong>Pattern</strong></td> 
+      <td><a id="pattern_description"/>Selects the support material pattern</td> 
+      <td><a id="pattern_example"/>Rectilinear is a very common choice</td> 
+      <td><a id="pattern_default"/>Rectilinear</td>
+    </tr>  
+    <tr> 
+      <td><a id="pattern_spacing_label"/><strong>Pattern Spacing</strong></td> 
+      <td><a id="pattern_spacing_description"/>Selects the spacing between instances of the pattern in mm</td> 
+      <td><a id="pattern_spacing_example"/>2.5 mm should produce standard infill</td> 
+      <td><a id="pattern_spacing_default"/>2.5mm</td> 
+    </tr> 
+    <tr> 
+      <td><a id="pattern_angle_label"/><strong>Pattern Angle</strong></td> 
+      <td><a id="pattern_angle_description"/>Angle at which the pattern is drawn</td> 
+      <td><a id="pattern_angle_example"/> Typically this setting is left at 0 degrees </td> 
+      <td><a id="pattern_angle_default"/> 0 </td> 
+    </tr> 
+</table>
 
 ## <a id="print_settings_section_label"/>Print Settings
 
@@ -166,6 +202,7 @@
       <td><a id="solid_fill_pattern_example"/></td>
       <td><a id="solid_fill_pattern_default"/>rectilinear</td>
     </tr>
+
 </table>  
 
 ## <a id="retraction_section_label"/>Retraction
