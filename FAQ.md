@@ -11,7 +11,7 @@ The old way of managing Slic3r configuration is still available under the `File`
 A: You said it: you exported the configuration, but you didn't save it into the built-in preset management system (see the question above). You're not required to save it. If you're comfortable with exported, monolithic, standalone config files (just like old Slic3r versions used), feel free to ignore the warning.
 
 ### Q: Where does Slic3r store its internal configuration files?
-A: Slic3r utilizes wxWidgets to store it's internal GUI configuration files. The exact location is platform-dependent and can be found by running `slic3.pl --debug`. Normally, there is no reason to poke around in these files, as they are all managed through the Slic3r GUI. You should probably use `Export Config...` from the `File` menu instead.
+A: Slic3r utilizes wxWidgets to store it's internal GUI configuration files. The exact location is platform-dependent and can be found by running `slic3r.pl --debug`. Normally, there is no reason to poke around in these files, as they are all managed through the Slic3r GUI. You should probably use `Export Config...` from the `File` menu instead.
 
 ### Q: How can I use Slic3r with Pronterface?
 A: There are basically two options. The simplest is to use Slic3r stand-alone and load the resulting G-code file directly into [Pronterface](https://github.com/kliment/Printrun).
