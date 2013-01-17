@@ -7,6 +7,23 @@
 
 ### Blender
 
+Make sure you remove duplicate edges and vertices (select all, hit 'w' -> Remove doubles) before exporting the STL.
+
+Recalculate normals with ctrl-n after editing your part.
+
+Check if anything else is wrong by hitting shift-ctrl-alt-m to check if your part is non-manifold.
+
+## Fixing broken .stl models
+
+### Meshlab
+http://vcg.isti.cnr.it/~dellepiane/Corso_2011/8_MeshLab_Mesh_Processing1.pdf
+
+### Netfabb
+* Basic -  http://www.netfabb.com/basic.php
+* Cloud -  http://cloud.netfabb.com/
+
+### Blender
+
 (Note: after making changes to an STL in blender, make sure you exit edit mode and select your part before exporting as STL again. Otherwise you may be re-exporting the original part, even after you've made some changes.)
 
 To edit an STL in blender, you will normally start blender, delete the default cube (hit 'x' and select Delete), import your STL, select it, and then enter Edit mode by hitting <tab>. The following instructions assume you're in edit mode. When you're done, hit <tab> again to exit edit mode, and then you can export your new clean STL.
@@ -20,12 +37,3 @@ Duplicate vertices and edges can be fixed in blender. In edit mode, hit 'a' unti
 It is good to also do Normals->Recalculate Outside in the mesh menu after removing doubles, because sometimes triangles get flipped to become holes in that operation. To see how things look, hit 'n' to show the context menu, and enable vertex and face normals. Adjust the length for clarity. The hotkey to fix normals: In edit mode, hit 'a' to select all, and hit ctrl-n to recalculate normals.
 
 3D scanned organic parts are often really unclean around the stitched edges, and can have lots of faces crossing each other at the intersections. One possible way to fix this is to delete all the unclean faces, and fill in the holes with alt-f. Then you can enter sculpt mode to clean up the shape, if necessary. This can take some time, depending on the object.
-
-## Fixing broken .stl models
-
-### Meshlab
-http://vcg.isti.cnr.it/~dellepiane/Corso_2011/8_MeshLab_Mesh_Processing1.pdf
-
-### Netfabb
-* Basic -  http://www.netfabb.com/basic.php
-* Cloud -  http://cloud.netfabb.com/
