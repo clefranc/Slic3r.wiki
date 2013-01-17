@@ -7,6 +7,8 @@
 
 ### Blender
 
+...it's good to also do Normals->Recalculate Outside in the mesh menu after removing doubles, because sometimes triangles get flipped to become holes in that operation. (Though that didn't seem necessary in this case.)
+
 ## Fixing broken .stl models
 
 ### Meshlab
