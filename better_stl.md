@@ -7,7 +7,7 @@
 
 ### Blender
 
-Make sure you remove duplicate edges and vertices (select all, hit 'w' -> Remove doubles) before exporting the STL.
+Make sure you remove duplicate edges and vertices (select all, hit 'w', select Remove doubles) before exporting the STL.
 
 Recalculate normals with ctrl-n after editing your part.
 
@@ -26,7 +26,7 @@ http://vcg.isti.cnr.it/~dellepiane/Corso_2011/8_MeshLab_Mesh_Processing1.pdf
 
 (Note: after making changes to an STL in blender, make sure you exit edit mode and select your part before exporting as STL again. Otherwise you may be re-exporting the original part, even after you've made some changes.)
 
-To edit an STL in blender, you will normally start blender, delete the default cube (hit 'x' and select Delete), import your STL, select it, and then enter Edit mode by hitting <tab>. The following instructions assume you're in edit mode. When you're done, hit <tab> again to exit edit mode, and then you can export your new clean STL.
+To edit an STL in blender, you will normally start blender, delete the default cube (hit 'x' and select Delete), import your STL, select it, and then enter Edit mode by hitting TAB. The following instructions assume you're in edit mode. When you're done, hit TAB again to exit edit mode, and then you can export your new clean STL.
 
 Blender has functionality to detect if a part is non-manifold. In edit mode, hit 'z' to view wireframe mode, to see everything (hit 'z' again to exit wireframe mode). Hit 'a' until nothing is selected, and then hit shift-ctrl-alt-m. This will select any non-manifold edges and vertices. If you are in face select mode, you will get a warning - change to edge or vertex select mode and retry. Read on for some ways to fix some problems if your parts are non-manifold.
 
