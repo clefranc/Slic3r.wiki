@@ -26,7 +26,9 @@ http://vcg.isti.cnr.it/~dellepiane/Corso_2011/8_MeshLab_Mesh_Processing1.pdf
 
 (Note: after making changes to an STL in blender, make sure you exit edit mode and select your part before exporting as STL again. Otherwise you may be re-exporting the original part, even after you've made some changes.)
 
-To edit an STL in blender, you will normally start blender, delete the default cube (hit 'x' and select Delete), import your STL, select it, and then enter Edit mode by hitting TAB. The following instructions assume you're in edit mode. When you're done, hit TAB again to exit edit mode, and then you can export your new clean STL.
+To edit an STL in blender, you will normally start blender, delete the default cube (hit 'x' and select Delete), import your STL, select it (right-click), and then enter Edit mode by hitting TAB. The following instructions assume you're in edit mode. When you're done, hit TAB again to exit edit mode, and then you can export your new clean STL.
+
+Sometimes a part is upside down, or standing up instead of lying down. Without fixing this, prints come out all wrong. This can be fixed by importing the STL, selecting it (right-click), and hitting 'r' for rotate, then 'x' or 'y' for axis to rotate around, and finally the angle ('90' to lay down a standing part, '180' to flip a part that's upside down), followed by Enter to finish the task. If you screw anything up, you can hit Escape to cancels what you've done so far until you hit Enter. Otherwise you can use Undo. (You can of course rotate around the Z axis too, if you want to print a part at a different angle.)
 
 Blender has functionality to detect if a part is non-manifold. In edit mode, hit 'z' to view wireframe mode, to see everything (hit 'z' again to exit wireframe mode). Hit 'a' until nothing is selected, and then hit shift-ctrl-alt-m. This will select any non-manifold edges and vertices. If you are in face select mode, you will get a warning - change to edge or vertex select mode and retry. Read on for some ways to fix some problems if your parts are non-manifold.
 
