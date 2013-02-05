@@ -32,7 +32,7 @@ Whenever you edit your Slic3r configuration from within Pronterface, remember to
 
 ### How can I specify a custom filename format for output G-code files?
 You can specify a filename format by using any of the config options.  Just enclose them in square brackets, and Slic3r will replace them upon exporting. The additional `[input_filename]` and `[input_filename_base]` options will be replaced by the input file name (in the second case, the `.stl` extension will be stripped).
-More available variables include `[timestamp]`, `[year]`, `[month]`, `[day]`, `[hour]`, `[minute]`, `[second]`, `[version]`. When using the graphical interface, `[print_preset]`, `[filament_preset]`, `[printer_preset]` will be available too.
+More available variables include `[timestamp]`, `[year]`, `[month]`, `[day]`, `[hour]`, `[minute]`, `[second]`, `[version]`. When using the graphical interface, `[print_preset]`, `[filament_preset]`, `[printer_preset]` will be available too. Multi-value options can be called with indices, like `[nozzle_diameter_1]`, `[print_center_X]`, `[bed_size_Y]`.
 
 The default format is `[input_filename_base].gcode`, meaning that if you slice a `foo.stl` file, the output will be saved to `foo.gcode`.
 
@@ -40,6 +40,11 @@ See below for more complex examples:
 
     [input_filename_base]_h[layer_height]_p[perimeters]_s[solid_layers].gcode
     [input_filename]_center[print_center]_[layer_height]layers.gcode
+
+### What placeholders can I use in custom G-code?
+
+Look at the question above: you can use the same placeholders as the custom output filename format.
+In the layer_change custom G-code you can also use the following variables which are useful in multi-extruder environments: `[next_extruder]`, `[previous_extruder]` (they return the 0-indexed tool number). You can also nest the multi-value variables like this: `[temperature_[next_extruder]]`.
 
 ## Calibration
 ### Q: How come my prints are not dimensionally accurate?
