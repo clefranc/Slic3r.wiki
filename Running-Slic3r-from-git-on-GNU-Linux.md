@@ -75,5 +75,8 @@ sudo yum install git curl gcc-c++ perl-Wx \
     perl-Math-PlanePath perl-Boost-Geometry-Utils perl-Math-Clipper \
     perl-Math-ConvexHull perl-Math-Geometry-Voronoi perl-parent \
     perl-Growl-GNTP perl-Class-XSAccessor perl-XML-SAX-ExpatXS \
-    perl-Math-ConvexHull-MonotoneChain
+    perl-Math-ConvexHull-MonotoneChain perl-ExtUtils-XSpp \
+    perl-ExtUtils-CppGuess perl-ExtUtils-Typemaps-Default \
+    perl-Capture-Tiny perl-Test-Base perl-Test-Differences \
+    perl-Text-Diff perl-Module-Build-WithXSpp
 ````
