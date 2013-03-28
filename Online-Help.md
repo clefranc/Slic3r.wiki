@@ -390,6 +390,17 @@
 <p id="gcode_text">
   G-code is a set of instructions used by the printers firmware to interpret motor movements.
   Slic3r transforms a 3D object into G-code. When printing the code is sent to the printer.
+</p> <p>
+  Slic3r supports variable substitution in G-Code.  Any text in the form of [variable_name] will be substituted with the variable's value.
+</p> <p>
+  Example: If first_layer_temperature was set to 185c,
+</p> <p>
+    M109 S[first_layer_temperature] ; Wait for the extruder to reach temperature
+</p> <p>
+  Would be changed to:
+</p> <p>
+    M109 S185 ; Wait for the extruder to reach temperature
+</p> <p>
   For more information about G-code go to: <a href="http://www.reprap.org/wiki/G-code">http://www.reprap.org/wiki/G-code</a>
 </p>
 
@@ -417,4 +428,3 @@
 
 <a id="advanced"/>
 # Advanced  
-
