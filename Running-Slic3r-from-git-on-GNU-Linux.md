@@ -48,6 +48,8 @@ Slic3r can now be run:
 ./slic3r.pl
 ````
 
+## Other Distributions
+
 ### openSUSE package equivalents
 
 ```` bash
