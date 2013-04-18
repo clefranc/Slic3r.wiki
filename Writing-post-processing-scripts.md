@@ -10,6 +10,8 @@ Slic3r supports running multiple post-processing scripts on each generated G-cod
 
 Each script is called with the full path of the G-code file as the only parameter. Make sure the post-processing scripts are executable or Slic3r will throw an error.
 
+For security reasons you can't supply arguments to the scripts. However, you can just write a wrapper script.
+
 ## Reading configuration options
 
 All Slic3r configuration options are available as environment variables from within the post-processing scripts, all starting with `SLIC3R_`.
