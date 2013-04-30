@@ -64,7 +64,7 @@ sudo cpanm Boost::Geometry::Utils Math::Clipper \
 
 ```` bash
 sudo yum install git curl gcc-c++ perl-Wx \ 
-    perl-Module-Build perl-Net-DBus perl-App-cpanminus perl-Moo
+    perl-Module-Build perl-App-cpanminus perl-Moo
 sudo cpanm Boost::Geometry::Utils Math::Clipper \
    Math::ConvexHull Math::Geometry::Voronoi Math::PlanePath parent
 ````
@@ -73,7 +73,7 @@ sudo cpanm Boost::Geometry::Utils Math::Clipper \
 
 ```` bash
 sudo yum install git curl gcc-c++ perl-Wx \ 
-    perl-Module-Build perl-Net-DBus perl-App-cpanminus perl-Moo \
+    perl-Module-Build perl-App-cpanminus perl-Moo \
     perl-Math-PlanePath perl-Boost-Geometry-Utils perl-Math-Clipper \
     perl-Math-ConvexHull perl-Math-Geometry-Voronoi perl-parent \
     perl-Growl-GNTP perl-Class-XSAccessor perl-XML-SAX-ExpatXS \
