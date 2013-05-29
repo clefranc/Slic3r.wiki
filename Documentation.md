@@ -2,6 +2,7 @@
 
 ## Official documentation
 
+* [Slic3r Manual](https://github.com/alexrj/Slic3r-Manual) – work in progress by Gary Hodgson
 * [[Frequently Asked Questions|FAQ]]
 * [[Online Help|Online-help]] - Descriptions and examples of the Slic3r options
 * [README](https://github.com/alexrj/Slic3r/blob/master/README.markdown) - Covers command line usage
@@ -32,3 +33,4 @@
 * [Creating droplets for drag & drop slicing](http://replibot.blogspot.com/2012/01/drag-and-drop-slic3ring.html)
 * [Running perl and slic3r from a single shortcut](http://forums.reprap.org/read.php?263,140251)
 * [Installing Slic3r on Raspberry Pi](http://entropyprojects.blogspot.it/2012/08/slic3r-on-raspberry-pi.html)
+* [Tutorials in French on Geekduino.fr](http://geekuino.fr/)
