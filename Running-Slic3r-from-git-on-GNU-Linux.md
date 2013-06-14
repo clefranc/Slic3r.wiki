@@ -14,7 +14,7 @@ There is a fair chance that your distribution will not have the cpanminus packag
 
 ```` bash
 sudo apt-get install curl
-curl -L http://cpanmin.us | perl - --sudo App::cpanminus
+curl -L http://cpanmin.us | sudo perl - --sudo App::cpanminus
 ````
 
 ## Get Slic3r
