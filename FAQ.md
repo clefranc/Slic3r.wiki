@@ -46,6 +46,16 @@ See below for more complex examples:
 Look at the question above: you can use the same placeholders as the custom output filename format.
 In the layer_change custom G-code you can also use the following variables which are useful in multi-extruder environments: `[next_extruder]`, `[previous_extruder]` (they return the 0-indexed tool number). You can also nest the multi-value variables like this: `[temperature_[next_extruder]]`.
 
+### How can I have my printer start heating after my start G-code procedure is executed?
+
+Just put the heating command(s) in your start G-code, like this:
+
+    ... other start commands
+    M190 S[first_layer_bed_temperature]
+    M104 S[first_layer_temperature]
+
+Slic3r will detect you used those commands manually and it will not generate any one automatically. Also note that the `[]` syntax is the placeholder syntax described in previous questions, so it will be replaced automatically by the right values from your configuration without any need to hard-code temperatures.
+
 ## Calibration
 ### Q: How come my prints are not dimensionally accurate?
 A: Have you calibrated Slic3r for your printer? If not, follow the steps outlined in the [[Calibration]] guide.
