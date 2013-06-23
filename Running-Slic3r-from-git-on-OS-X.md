@@ -16,7 +16,15 @@ Another option is to install the stand-alone Command Line Tools for Xcode:
 * Download and install [Command Line Tools for Xcode](http://developer.apple.com/downloads)
 
 ## Installing Slic3r dependencies as non-root
-To install the Slic3r dependencies as non-root, first execute the following commands to install the Slic3r dependencies:
+To install the Slic3r dependencies as non-root, first download and unpack [local::lib](http://search.cpan.org/dist/local-lib/) and execute the following commands within the newly unpacked local-lib directory:
+
+    perl Makefile.PL --bootstrap
+    make test && make install
+    echo 'eval $(perl -I$HOME/perl5/lib/perl5 -Mlocal::lib)' >> ~/.bashrc
+    cd
+    source ~/.bashrc
+
+Your environment is now set up for installing perl modules under ``~/perl5/`` (the above instructions assume you are using ``/bin/bash`` as your shell, please see the local::lib [documentation](http://search.cpan.org/dist/local-lib/lib/local/lib.pm) for csh/zsh instructions). Next, execute the following commands to install the Slic3r dependencies:
 
     git clone git://github.com/alexrj/Slic3r
     cd Slic3r
@@ -25,7 +33,7 @@ To install the Slic3r dependencies as non-root, first execute the following comm
     cpanm Wx
 
 ### Updating locally installed modules
-An easy way to update only your locally installed modules is to parse the output of ``perldoc perllocal`` and pass the names of the locally installed modules to ``cpan -i``:
+An easy way to update only your locally installed modules is to parse the output of ``perldoc perllocal`` and pass the names of the locally installed modules to ``cpanm -i``:
 
     perldoc -t perllocal | grep Module | sed -e 's/^.* "Module" //' -e 's/-/::/g' | sort | uniq | xargs cpanm -i
 
