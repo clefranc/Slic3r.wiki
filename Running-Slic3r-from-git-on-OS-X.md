@@ -49,3 +49,6 @@ To instead install the Slic3r dependencies as root (not recommended), execute th
     cd Slic3r
     sudo cpan App::cpanminus
     sudo perl Build.PL
+
+## Troubleshooting
+If you have installed perl via MacPorts and the build fails, try using the original OS X version of perl (/usr/bin/perl).
