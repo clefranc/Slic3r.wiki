@@ -2,9 +2,9 @@
 
 ## Official documentation
 
-* [Slic3r Manual](https://github.com/alexrj/Slic3r-Manual) – work in progress by Gary Hodgson
+* [Slic3r Manual](http://manual.slic3r.org/) – work in progress by Gary Hodgson
 * [[Frequently Asked Questions|FAQ]]
-* [[Online Help|Online-help]] - Descriptions and examples of the Slic3r options
+* [[Online Help|Online-help]] - Descriptions and examples of the Slic3r options (obsolete)
 * [README](https://github.com/alexrj/Slic3r/blob/master/README.markdown) - Covers command line usage
 * [[Better .stl creation|better_stl]] - Tips for creating better .stl models
 * [[Writing post processing scripts]] - Hints for writing and invoking post-processing scripts
