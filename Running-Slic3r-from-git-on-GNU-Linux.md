@@ -34,11 +34,13 @@ If your package manager has a version of `Wx` >= `0.9901` you could replace that
 sudo apt-get install libwx-perl
 ````
 
-The command to install all of the dependencies through `cpanm` is:
+The command to install all of the dependencies is:
 ```` bash
-sudo cpanm Boost::Geometry::Utils Math::Clipper \
-    Math::ConvexHull Math::ConvexHull::MonotoneChain Math::Geometry::Voronoi Math::PlanePath Moo Wx XML::SAX
+sudo perl Build.PL
+sudo perl Build.PL --gui
 ````
+
+(The `--gui` one is not needed if you don't need the graphical interface.)
 
 ## Running Slic3r
 
@@ -56,8 +58,8 @@ Slic3r can now be run:
 zypper install curl
 zypper install perl-Wx
 zypper install cpanm
-sudo cpanm Boost::Geometry::Utils Math::Clipper \
-    Math::ConvexHull Math::Geometry::Voronoi Math::PlanePath Moo Wx Net::DBus
+sudo perl Build.PL
+sudo perl Build.PL --gui
 ````
 
 ### Fedora 17 package equivalents
@@ -65,8 +67,8 @@ sudo cpanm Boost::Geometry::Utils Math::Clipper \
 ```` bash
 sudo yum install git curl gcc-c++ perl-Wx \
     perl-Module-Build perl-App-cpanminus perl-Moo
-sudo cpanm Boost::Geometry::Utils Math::Clipper \
-   Math::ConvexHull Math::Geometry::Voronoi Math::PlanePath parent
+sudo perl Build.PL
+sudo perl Build.PL --gui
 ````
 
 ### Fedora 18 package equivalents
@@ -82,3 +84,5 @@ sudo yum install git curl gcc-c++ perl-Wx \
     perl-Capture-Tiny perl-Test-Base perl-Test-Differences \
     perl-Text-Diff perl-Module-Build-WithXSpp
 ````
+
+(You might still need to run `sudo perl Build.PL` and `sudo perl Build.PL --gui` after that one.)
