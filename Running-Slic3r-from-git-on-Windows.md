@@ -58,13 +58,13 @@ The Slic3r depends on few modules. We will be downloading, compiling and install
 ```
 cpan JSON App::cpanminus
 cpanm https://github.com/alexrj/Math-Libm/tarball/master
-   (The above is to install a custom Math::Libm build, because one of the function is undefined in the MinGW math libarary)
-cpanm Moo Math::Clipper Math::Geometry::Voronoi Boost::Geometry::Utils Class::XSAccessor Math::ConvexHull::MonotoneChain Math::PlanePath
+   (The above is to install a custom Math::Libm build, because one of the function is undefined in the MinGW math library)
 ```
 * Now cd to the folder where Slic3r source code is cloned, and proceed with the Build process to verify the dependence installed:
 ```
 cd Slic3r
 perl Build.PL
+perl Build.PL --gui
 ```
 
 # Starting Slic3r
