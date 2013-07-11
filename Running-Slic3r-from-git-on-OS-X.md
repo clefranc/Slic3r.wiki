@@ -15,8 +15,17 @@ Another option is to install the stand-alone Command Line Tools for Xcode:
 
 * Download and install [Command Line Tools for Xcode](http://developer.apple.com/downloads)
 
+## Installing Slic3r dependencies as root
+To instead install the Slic3r dependencies as root, execute the following steps:
+
+    git clone git://github.com/alexrj/Slic3r
+    cd Slic3r
+    sudo cpan App::cpanminus
+    sudo perl Build.PL
+    sudo perl Build.PL --gui
+
 ## Installing Slic3r dependencies as non-root
-To install the Slic3r dependencies as non-root, first download and unpack [local::lib](http://search.cpan.org/dist/local-lib/) and execute the following commands within the newly unpacked local-lib directory:
+To install the Slic3r dependencies as non-root (many people prefer not to touch their system directories), first download and unpack [local::lib](http://search.cpan.org/dist/local-lib/) and execute the following commands within the newly unpacked local-lib directory:
 
     perl Makefile.PL --bootstrap
     make test && make install
@@ -30,25 +39,12 @@ Your environment is now set up for installing perl modules under ``~/perl5/`` (t
     cd Slic3r
     cpan App::cpanminus
     perl Build.PL
-    cpanm Wx
+    perl Build.PL --gui
 
 ### Updating locally installed modules
 An easy way to update only your locally installed modules is to parse the output of ``perldoc perllocal`` and pass the names of the locally installed modules to ``cpanm -i``:
 
     perldoc -t perllocal | grep Module | sed -e 's/^.* "Module" //' -e 's/-/::/g' | sort | uniq | xargs cpanm -i
-
-## Growl support
-In order for Slic3r to use [Growl](http://growl.info/) you need to install the suggested ``Growl::GNTP`` module. If you neglected to install it when running `perl Build.PL`, install it by executing the following:
-
-    cpanm Growl::GNTP
-
-## Installing Slic3r dependencies as root
-To instead install the Slic3r dependencies as root (not recommended), execute the following steps:
-
-    git clone git://github.com/alexrj/Slic3r
-    cd Slic3r
-    sudo cpan App::cpanminus
-    sudo perl Build.PL
 
 ## Troubleshooting
 If you have installed perl via MacPorts and the build fails, try using the original OS X version of perl (/usr/bin/perl).
