@@ -18,6 +18,9 @@ Another option is to install the stand-alone Command Line Tools for Xcode:
 ## Installing Slic3r dependencies as root
 To instead install the Slic3r dependencies as root, execute the following steps:
 
+Note: Newer versions of OS X (Maverick) have perl 5.16 as default with which Slic3r is not supported.
+The default can be changed with: `sudo defaults write com.apple.versioner.perl Version 5.12`
+
     git clone git://github.com/alexrj/Slic3r
     cd Slic3r
     sudo cpan App::cpanminus
