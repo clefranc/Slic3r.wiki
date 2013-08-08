@@ -16,7 +16,7 @@ A way to calibrate is to print a single wall object, (like the ones that come wi
 
 * Print the [_40x10.STL](https://github.com/ahmetcemturan/SFACT/blob/master/calibration/_40x10.STL) file.
 
-* Open the Gcode file and look for the value for single wall width.  Take a note.
+* Open the Gcode file and look for the value for perimeters extrusion width.  Take a note.
 
 * Using Calipers measure the wall thickness of all 4 sides of the thin wall cube.  Throw out the largest value, and average the other 3. (Be sure you measure from the top of the box, not the bottom, the bottom might be flared out because of the 1st layer not being perfectly level.  Also if you have big variations it is a good idea to measure the side that is extruded last as the extrusion will have mostly stabilised by then (after the Z-move).  Try to measure the smallest number of layers possible from top as the slightest vertical misalignment of your layers will increase the measured value.  Ideally a single layer would be best but very difficult with regular calipers. (Make sure the measuring device is not biting into the filament during measurement.)
 
