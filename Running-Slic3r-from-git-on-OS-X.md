@@ -1,5 +1,8 @@
 This page contains instructions on how to run the latest Slic3r from git on Apple OS X. The instructions have been verified to work on OS X Lion (10.7) and OS X Mountain Lion (10.8). Please notice that following these instructions are **not** needed for running the binary releases of Slic3r for OS X available from [slic3r.org](http://slic3r.org/).
 
+Note: Newer versions of OS X (Maverick) have perl 5.16 as default with which Slic3r is not supported.
+The default can be changed with: `sudo defaults write com.apple.versioner.perl Version 5.12`
+
 ## Installing the necessary command line tools
 There are two ways to install the necessary command line tools (git, cc, ...) for installing Slic3r and its dependencies on OS X. Both require creating a free Apple ID.
 
@@ -17,9 +20,6 @@ Another option is to install the stand-alone Command Line Tools for Xcode:
 
 ## Installing Slic3r dependencies as root
 To instead install the Slic3r dependencies as root, execute the following steps:
-
-Note: Newer versions of OS X (Maverick) have perl 5.16 as default with which Slic3r is not supported.
-The default can be changed with: `sudo defaults write com.apple.versioner.perl Version 5.12`
 
     git clone git://github.com/alexrj/Slic3r
     cd Slic3r
