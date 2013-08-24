@@ -54,11 +54,9 @@ Now continue with installing the dependencies section.
 The Slic3r depends on few modules. We will be downloading, compiling and installing them. The `cpan` tool will do the magic for us.
 
 * First, verify your Perl command environment is working.  Start the prompt as stated above, then type `perl -v`.  You should get some meaningful message.  Check your perl installation if not.
-* Then issue the following commands:
+* Then issue the following command:
 ```
 cpan JSON App::cpanminus
-cpanm https://github.com/alexrj/Math-Libm/tarball/master
-   (The above is to install a custom Math::Libm build, because one of the function is undefined in the MinGW math library)
 ```
 * Now cd to the folder where Slic3r source code is cloned, and proceed with the Build process to verify the dependence installed:
 ```
