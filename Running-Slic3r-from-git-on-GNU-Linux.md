@@ -42,6 +42,14 @@ sudo perl Build.PL --gui
 
 (The `--gui` one is not needed if you don't need the graphical interface.)
 
+## Moo: bug in Moo 1.003
+If you are trying Slic3r 0.9.10b from source under linux, it can cause an error:
+Deep recursion on subroutine "Slic3e::flow::new"
+Then you need to download Moo 1.002 from http://search.cpan.org/~mstrout/Moo-1.002000/
+and install it with `cpanm install Moo-1.002000.tar.gz`
+See https://github.com/alexrj/Slic3r/issues/1388.
+Remove this note if not valid anymore
+
 ## Running Slic3r
 
 Slic3r can now be run:
