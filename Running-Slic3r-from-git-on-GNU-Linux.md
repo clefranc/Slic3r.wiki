@@ -10,6 +10,11 @@ sudo apt-get install git build-essential libgtk2.0-dev libwxgtk2.8-dev libwx-per
 sudo apt-get install cpanminus
 ````
 
+If you also want the 3D preview you need to install these too:
+```` bash
+sudo apt-get install libxmu-dev freeglut3-dev
+````
+
 There is a fair chance that your distribution will not have the cpanminus package. In that case, just install it with these two commands:
 
 ```` bash
@@ -41,14 +46,6 @@ sudo perl Build.PL --gui
 ````
 
 (The `--gui` one is not needed if you don't need the graphical interface.)
-
-## Moo: bug in Moo 1.003
-If you are trying Slic3r 0.9.10b from source under linux, it can cause an error:
-Deep recursion on subroutine "Slic3e::flow::new"
-Then you need to download Moo 1.002 from http://search.cpan.org/~mstrout/Moo-1.002000/
-and install it with `cpanm install Moo-1.002000.tar.gz`
-See https://github.com/alexrj/Slic3r/issues/1388.
-Remove this note if not valid anymore
 
 ## Running Slic3r
 
