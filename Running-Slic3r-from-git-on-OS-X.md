@@ -17,9 +17,9 @@ Another option is to install the stand-alone Command Line Tools for Xcode:
 
 ### OSX 10.9 Maverick
 
-Newer versions of OS X (Maverick) have perl 5.16 as default with which Slic3r is not supported.
+* Newer versions of OS X (Maverick) have perl 5.16 as default with which Slic3r is not supported.
 The default can be changed with: `defaults write com.apple.versioner.perl Version 5.12`
-Command Line Tools can be installed with: xcode-select --install
+* Command Line Tools can be installed with: xcode-select --install
 
 ## Installing Slic3r dependencies as root
 To instead install the Slic3r dependencies as root, execute the following steps:
