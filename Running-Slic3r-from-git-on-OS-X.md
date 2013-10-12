@@ -17,6 +17,7 @@ One option is to install the full, graphical Xcode IDE (version 4.3 or later), w
 Another option is to install the stand-alone Command Line Tools for Xcode:
 
 * Download and install [Command Line Tools for Xcode](http://developer.apple.com/downloads)
+* In OSX 10.9 Maverick, Command Line Tools need to be installed with: xcode-select --install
 
 ## Installing Slic3r dependencies as root
 To instead install the Slic3r dependencies as root, execute the following steps:
