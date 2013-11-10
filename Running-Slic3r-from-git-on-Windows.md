@@ -22,7 +22,7 @@ The GUI counterparts provide their own way to start working with a repo, but at 
 
 You can choose between Citrus Perl or Strawberry Perl. Either will do. They include MinGW which faciliates installing additional Perl modules.
 
-Citrus Perl has the ability to clone and re-distribute after customization and generate deployable executable. It installs cleanly install into a standalone folder and won't touch the Windows system in any ways. Side by side installation is easy. This is what the Slic3r used to built the deployable Windows binary. MinGW is downloaded separately (though automatically).
+Citrus Perl installs cleanly into a standalone folder and won't touch the Windows system in any ways. MinGW is downloaded separately (though automatically). At the time of writing, 3D preview won't work with Citrus Perl on 64-bit Windows because its MinGW lacks FreeGLUT.
 
 Strawberry Perl comes with the MinGW packaged in an MSI installer, and touch the environment variable such that integrates itself into the Windows shell. Side by side installation of different versions would be difficult if not impossible.
 
@@ -36,6 +36,10 @@ Strawberry Perl comes with the MinGW packaged in an MSI installer, and touch the
   * Select the Folder where you would like to install the compiler and click Ok. (You could ask it to extract to C:\dev\CitrusPerl too)
   * You can now close the citrusperl utilities.
 * Run `citrusterm.bat` in `C:\dev\CitrusPerl\bin` (it might be called `citrusterm32.bat` if you downloaded the 32-bit version), and you get a command prompt with Perl environment ready.
+* Then issue the following command:
+```
+cpan JSON App::cpanminus
+```
 
 You will need to open the `citrusterm` prompt every time you want to launch Slic3r, or run Perl for that matters.
 Now continue with the installing dependencies section.
@@ -54,10 +58,6 @@ Now continue with installing the dependencies section.
 The Slic3r depends on few modules. We will be downloading, compiling and installing them. The `cpan` tool will do the magic for us.
 
 * First, verify your Perl command environment is working.  Start the prompt as stated above, then type `perl -v`.  You should get some meaningful message.  Check your perl installation if not.
-* Then issue the following command:
-```
-cpan JSON App::cpanminus
-```
 * Now cd to the folder where Slic3r source code is cloned, and proceed with the Build process to verify the dependence installed:
 ```
 cd Slic3r
