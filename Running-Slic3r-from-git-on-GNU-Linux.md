@@ -83,4 +83,12 @@ sudo yum install git curl gcc-c++ perl-Wx \
     perl-Text-Diff perl-Module-Build-WithXSpp
 ````
 
+### Gentoo package equivalents
+
+```` bash
+layman -a perl-experimental-snapshots
+emerge App-cpanminus
+emerge dev-perl/Moo
+````
+
 (You might still need to run `sudo perl Build.PL` and `sudo perl Build.PL --gui` after that one.)
