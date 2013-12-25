@@ -7,7 +7,7 @@ The following procedure has been tested on Ubuntu 12.04 LTS.
 Install the following packages:
 
 ```` bash
-sudo apt-get install git build-essential libgtk2.0-dev libwxgtk2.8-dev libwx-perl libmodule-build-perl libnet-dbus-perl
+sudo apt-get install git build-essential libgtk2.0-dev libwxgtk2.8-dev libwx-perl libmodule-build-perl libnet-dbus-perl libexpat1-dev
 
 sudo apt-get install cpanminus
 ````
