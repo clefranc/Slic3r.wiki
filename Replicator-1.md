@@ -6,6 +6,24 @@ The workflow normally is
 2. Create an new gcode file, create optionally also a new stl (for viewing purposes).
 3. Open the gcode (or stl) in ReplicatorG which is the original software for the Makerbot Replicator 1. Click on the build button to send the gcode to the printer. 
 
+### Not working
+
+Not working at the moment is printing with print head 2. You can force it in replicatorg by changing T0 into T1.
+
+Specifically, the problem is:
+
+1. The skirt is always with T0, so right extruder, this due to code `M135 T0`
+
+2. You can change in Print Setting->Multiple Extruders which extruder to use (1 or 2) for different parts.
+However, this is governed via gcode in Slic3r: `M135 T1` This is not working with the start Ggcode given. To test: add to start gcode to also heat second extruder:
+
+`M104 S220 T0 `
+
+`M104 S220 T1 `
+
+
+
+
 ### printer settings
 Following is a working setting for .Slic3r/printer/replicator1dual.ini
 
