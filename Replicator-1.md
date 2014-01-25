@@ -17,7 +17,7 @@ Specifically, the problem is:
 
 1. The skirt is always with T0, so right extruder, this due to code `M135 T0`. So, to print with left head, skirt must be 0, so as not to be present.
 
-2. Dual head printing needs specific start gcode, still to test what works.
+2. Dual head printing needs specific start gcode. Tested with support in other color. For replictatorg software, some codes are present in the gcode that it does not understand. After pressing ok on that, print is fine though.
 
 ## printer settings 
 ### Only using right (default T0) extruder
