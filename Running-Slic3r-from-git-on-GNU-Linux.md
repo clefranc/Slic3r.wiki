@@ -14,7 +14,7 @@ sudo apt-get install cpanminus
 
 If you also want the 3D preview you need to install these too:
 ```` bash
-sudo apt-get install libxmu-dev freeglut3-dev
+sudo apt-get install libxmu-dev freeglut3-dev libwxgtk-media2.8-dev
 ````
 
 There is a fair chance that your distribution will not have the cpanminus package. In that case, just install it with these two commands:
