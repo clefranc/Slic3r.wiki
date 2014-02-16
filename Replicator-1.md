@@ -11,13 +11,13 @@ The workflow normally is
 
 ## Not working
 
-You need different configurations for printing with right (T0) head, left head or both heads! 
+All works, **BUT** you need different configurations for printing with right (T0) head, left head or both heads! 
 
 Specifically, the problem is:
 
-1. The skirt is always with T0, so right extruder, this due to code `M135 T0`. So, to print with left head, skirt must be 0, so as not to be present.
+1. The skirt is always with T0, so right extruder, this due to code `M135 T0`. So, to print with **left** head, skirt must be 0, so as not to be present.
 
-2. Dual head printing needs specific start gcode. Tested with support in other color. For replictatorg software, some codes are present in the gcode that it does not understand. After pressing ok on that, print is fine though.
+2. Dual head printing needs specific start gcode. For replictatorG software, some codes are present in the gcode that it does not understand (M135). After pressing _Proceed_, print is fine though.
 
 ## printer settings 
 ### Only using right (default T0) extruder
@@ -81,8 +81,20 @@ wipe = 0,0
 z_offset = 0
 ```
 
-### Using both extruder on a single print
-When printing with two heads with the replicator 1 via the Replicatorg software, a specific starting sequence must be passed. So we give here the printer ini file. Use for filament settings the ini file below, and for print settings the default one for the right (T0) print head. In the print settings there, you off course need to change the extruder settings, so as to use extruder 1 and 2 there as to your desire, for example support with extruder 2 (T1), and perimeters and infil with extruder 1 (T0).
+### Using both extruders on a single print
+When printing with two heads with the replicator 1 via the Replicatorg software, a specific starting sequence must be passed. So we give here the printer ini file. Use for filament settings the ini file below, and for print settings the default one for the **right** (T0) print head. In the print settings there, you off course need to change the extruder settings, so as to use extruder 1 and 2 for infill/support/... as to your desire, for example support with extruder 2 (T1), and perimeters and infil with extruder 1 (T0). 
+
+For printing different parts of an object with different materials the workflow is the following:
+
+1. You need an STL for each piece you want with a different extruder (different material)
+2. Start with an empty platter
+3. In menu File go to _Combine multi material STL files_
+4. Select the (minimum) two STL files you want to combine (SHIFT/CTRL+click), and press OK
+5. For the next open file dialog press CANCEL to indicate you have all files selected
+6. The next file dialog is a save dialog for an xml file which you save to a good location
+7. With drag and drop, drop the xml file from 6. on the platter
+6. In the toolbar, select _Settings_, and go to tabpage MATERIAL. Select for each STL file the extruder you want to use
+7. For replicatorg, select the following ini file so as to be able to print with two heads
 
 Here is the working setting for .Slic3r/printer/replicator1dual_bothheads.ini
 
