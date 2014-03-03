@@ -56,6 +56,14 @@ Just put the heating command(s) in your start G-code, like this:
 
 Slic3r will detect you used those commands manually and it will not generate any one automatically. Also note that the `[]` syntax is the placeholder syntax described in previous questions, so it will be replaced automatically by the right values from your configuration without any need to hard-code temperatures.
 
+### How can I run custom G-code after heating is complete?
+
+Same as above: if you insert explicit heating commands into your custom G-code Slic3r will not insert them in arbitrary places. This allows you to customize the entire procedure. For example:
+
+    ... some start commands (for example: park extruder, initialize PID etc.)
+    M109 S[first_layer_temperature] ; wait for temperature
+    ... more start commands (for example: prime extruder etc.)
+
 ## Calibration
 ### Q: How come my prints are not dimensionally accurate?
 A: Have you calibrated Slic3r for your printer? If not, follow the steps outlined in the [[Calibration]] guide.
