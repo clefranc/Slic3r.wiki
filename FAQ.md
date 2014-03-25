@@ -1,5 +1,10 @@
 This is a list of frequently asked questions - and answers - regarding Slic3r.
 
+## Speed
+
+### Q: The speeds in G-code are different than the ones I configured in Slic3r. Why?
+A: First, keep in mind G-code contains speeds in mm/min, while they are expressed in mm/sec in Slic3r. Then, make sure you configured the cooling logic as well (under the Filament section), since the cooling options affect printing speed.
+
 ## Configuration
 
 ### Q: Save Preset? Export Config? Load Config? I'm confused...
