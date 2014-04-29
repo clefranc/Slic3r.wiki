@@ -89,3 +89,11 @@ The `M203` command can be used to set the run-time flow rate limit. Just divide 
 
 Marlin will apply the limit and blend your moves so that no extrusion exceeds your max rate.
 You can easily include the `M203` command inside the Start G-code in Slic3r to have it automatically prepended to your prints. Note that the firmware uses this limit in a smart way, by blending all your speeds to match it.
+
+## Troubleshooting
+
+### Q: Why does the hollow calibration cube fail?
+
+Slic3r honors the configured number of perimeters, so there's no room left for anchoring the bridge. The only way to anchor it would be to automatically reduce the number of perimeters on that layer, but this would violate the configuration provided by the user (the reason the hollow calibration cube is mentioned here and there is because Skeinforge used to reduce perimeters).
+While this strict design choice of Slic3r might be disappointing, it's actually a very good thing in day-by-day usage, when no hollow cubes need to be printed.
+We recommend to use a proper calibration model for bridging.
