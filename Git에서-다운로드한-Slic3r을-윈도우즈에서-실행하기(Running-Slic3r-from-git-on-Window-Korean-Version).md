@@ -60,9 +60,9 @@ Slic3r은 몇가지 모듈에 의존합니다. 그 모듈들을 다운로드 한
 * First, verify your Perl command environment is working. Start the prompt as stated above, then type perl -v. You should get some meaningful message. Check your perl installation if not.
 * Now cd to the folder where Slic3r source code is cloned, and proceed with the Build process to verify the dependence installed:
 
-`cd Slic3r`
-`perl Build.PL`
-`perl Build.PL --gui`
+`cd Slic3r
+perl Build.PL
+perl Build.PL --gui`
 
 Starting Slic3r
 
