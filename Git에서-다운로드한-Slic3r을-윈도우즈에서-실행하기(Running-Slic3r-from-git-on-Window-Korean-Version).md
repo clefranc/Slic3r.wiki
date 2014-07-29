@@ -47,24 +47,24 @@ Strawberry Perl은 MinGW와 함께 MSI 인스톨러로 통합되어 제공되며
  * C:\dev\CitrusPerl\binRun에 있는 `citrusterm.bat`을 실행합니다(32비트 버전을 다운로드하였다면 `citrusterm32.bat`로 지정되어 있을 수 있습니다), 이제 Perl 환경을 명령 프롬프트로 실행할 준비가 되었습니다.
  * Then issue the following command:
 
-    cpan JSON App::cpanminus
+cpan JSON App::cpanminus
 
 아마 citrusterm 프롬프트를 Slic3r을 실행하거나 그것을 위해 Perl을 실행해야 할 때 매번 실행해야 할 수 있습니다. Now continue with the installing dependencies section.
 
-Strawberry Perl
+### Strawberry Perl
 
 ***
 
-    http://strawberryperl.com/에서 Strawberry Perl을 다운로드하고, 5.14 and 32 bit (64-bit Windows일지라도) is tested at the time of this writing.
-    Install it, following the on screen instruction. Basically that means keep clicking Next.
-    Now your command prompt is loaded with Perl. You start the command prompt with...
-        In the Start Menu, All Programs, then Accessories, finally Command Prompt
-        Press Win+R, type cmd, then Enter.
-        For Vista/Windows 7: open the Start menu, type cmd in the search box, then Enter.
+ * http://strawberryperl.com/에서 Strawberry Perl을 다운로드하고, 5.14 and 32 bit (64-bit Windows일지라도) is tested at the time of this writing.
+ * 설치 후, 화면에 나오는 instruction을 따릅니다. 기본적으로 Next만 계속 누르면 됩니다.
+ * 이제 여러분의 명령 프롬프트는 Perl로 로드되었습니다. 아래와 같이 명령 프롬프트를 시작할 수 있습니다.
+ * 시작 메뉴 > 모든 프로그램 > 보조프로그램 > 명령 프롬프트 순으로 들어갑니다.
+ * Win+R을 누르고, cmd를 입력한 후, 엔터 키를 누릅니다.
+ * For Vista/Windows 7: open the Start menu, type cmd in the search box, then Enter.
 
 이제 의존성 부분에서 설치를 계속합니다.
 
-의존성 설치
+### 의존성 설치
 
 ***
 
@@ -77,13 +77,15 @@ Slic3r은 몇가지 모듈에 의존합니다. 그 모듈들을 다운로드 한
 perl Build.PL
 perl Build.PL --gui`
 
-Starting Slic3r
+### Starting Slic3r
 
-If you got the dependencies installed, now you could fire up the Slic3r with still in the command prompt by:
+***
 
-perl slic3r.pl
+의존성 설치가 완료되었다면, 이제 Slic3r을 명령 프롬프트에서 다음과 같이 실행할 수 있습니다:
 
-To start slic3r with a single click You should create a shortcut with a target that shows to the full path of the "wperl.exe" file and then the full path to Your "slicer.pl" file. For example, C:\dev\CitrusPerl\bin\wperl.exe C:\Users\YourUsername\Documents\GitHub\Slic3r\slic3r.pl
+> perl slic3r.pl
+
+slic3r을 클릭 한 번으로 실행하기 위해서는 You should create a shortcut with a target that shows to the full path of the "wperl.exe" file and then the full path to Your "slicer.pl" file. For example, `C:\dev\CitrusPerl\bin\wperl.exe C:\Users\YourUsername\Documents\GitHub\Slic3r\slic3r.pl`
 
 Happy Slicing!
 
