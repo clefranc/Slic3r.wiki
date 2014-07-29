@@ -8,9 +8,9 @@ Slic3r의 압축된 소스 코드는 Github에서 다운로드할 수 있습니�
 
 Git는 리눅스 커널의 개발용 도구로 만들어졌지만, 윈도우즈 용으로 발전하였습니다. 다음 중 기호에 맞는 것을 설치하십시오.
 
-    윈도우즈용 GitHub는 직관화된 GUI 툴로, Github 팀에 의하여 개발되었습니다.
-    TortoiseGit는 GUI 와 쉘을 통합한 구조이며, UI는 TortoiseSvn과 유사합니다.
-    Msysgit. 원본 GIT와 일치하며, 명령 프롬프트와 API를 제공합니다. 위에 작성된 GUI 툴들은 Msysgit에 의존하며 내부에 Msysgit을 포함하고 있습니다.
+* 윈도우즈용 GitHub는 직관화된 GUI 툴로, Github 팀에 의하여 개발되었습니다.
+* TortoiseGit는 GUI 와 쉘을 통합한 구조이며, UI는 TortoiseSvn과 유사합니다.
+* Msysgit. 원본 GIT와 일치하며, 명령 프롬프트와 API를 제공합니다. 위에 작성된 GUI 툴들은 Msysgit에 의존하며 내부에 Msysgit을 포함하고 있습니다.
 
 If asked, Git bash 대신 윈도우즈 프롬프트에서 작동하는 git 툴을 선택하세요 (adjust path environment). Line ending conversions이 상관없다면, Git bash도 좋은 선택입니다.
 
@@ -75,7 +75,6 @@ Happy Slicing!
 
 FAQ
 
-    Got "Can't write to cpanm home '/.cpanm' You should fix it with chown/chmod first." while issuing cpanm commands.
-
-    You have to Shift-Right-click on the C: drive and click "Open Command Window Here" from the drop down list. Then in the command window type "mkdir .cpanm". You can close the command window and continue the install.
+* Got "Can't write to cpanm home '/.cpanm' You should fix it with chown/chmod first." while issuing cpanm commands.
+You have to Shift-Right-click on the C: drive and click "Open Command Window Here" from the drop down list. Then in the command window type "mkdir .cpanm". You can close the command window and continue the install.
 
