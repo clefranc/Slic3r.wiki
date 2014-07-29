@@ -52,16 +52,17 @@ Strawberry Perl
         For Vista/Windows 7: open the Start menu, type cmd in the search box, then Enter.
 
 Now continue with installing the dependencies section.
-Installing the dependencies
 
-The Slic3r depends on few modules. We will be downloading, compiling and installing them. The cpan tool will do the magic for us.
+의존성 설치
 
-    First, verify your Perl command environment is working. Start the prompt as stated above, then type perl -v. You should get some meaningful message. Check your perl installation if not.
-    Now cd to the folder where Slic3r source code is cloned, and proceed with the Build process to verify the dependence installed:
+Slic3r은 몇가지 모듈에 의존합니다. 그 모듈들을 다운로드 한 후, 컴파일하고 설치할 것입니다. The cpan tool will do the magic for us.
 
-cd Slic3r
-perl Build.PL
-perl Build.PL --gui
+* First, verify your Perl command environment is working. Start the prompt as stated above, then type perl -v. You should get some meaningful message. Check your perl installation if not.
+* Now cd to the folder where Slic3r source code is cloned, and proceed with the Build process to verify the dependence installed:
+
+`cd Slic3r`
+`perl Build.PL`
+`perl Build.PL --gui`
 
 Starting Slic3r
 
@@ -76,5 +77,6 @@ Happy Slicing!
 FAQ
 
 * Got "Can't write to cpanm home '/.cpanm' You should fix it with chown/chmod first." while issuing cpanm commands.
+
 You have to Shift-Right-click on the C: drive and click "Open Command Window Here" from the drop down list. Then in the command window type "mkdir .cpanm". You can close the command window and continue the install.
 
