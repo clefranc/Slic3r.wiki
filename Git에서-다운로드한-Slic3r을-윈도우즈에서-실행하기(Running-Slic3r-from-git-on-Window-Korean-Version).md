@@ -20,9 +20,9 @@ It all boils down to this git clone command: git clone git://github.com/alexrj/S
 
 윈도우즈용 Perl 설치하기
 
-You can choose between Citrus Perl or Strawberry Perl. Either will do. They include MinGW which faciliates installing additional Perl modules.
+여러분은 Citrus Perl 이나 Strawberry Perl 둘 중 하나를 선택할 수 있습니다. 어느 것이든 상관은 없습니다. 둘 다 추가적인 Perl 모듈을 설치할 수 있게 도와주는 MinGW를 포함하고 있습니다.
 
-Citrus Perl installs cleanly into a standalone folder and won't touch the Windows system in any ways. MinGW is downloaded separately (though automatically). At the time of writing, 3D preview won't work with Citrus Perl on 64-bit Windows because its MinGW lacks FreeGLUT.
+Citrus Perl은 스탠드얼론 폴더에 깔끔하게 설치되며 윈도우즈 시스템을 건드리지 않습니다. MinGW는 분리되어 다운로드되며(자동으로 다운로드되지만). 설치 시에, 3D 프리뷰는 64비트 윈도우즈에서 Citrus Perl과 동작하지 않을 것인데, 이것은 MinGW가  FreeGLUT이 없기 때문입니다..
 
 Strawberry Perl comes with the MinGW packaged in an MSI installer, and touch the environment variable such that integrates itself into the Windows shell. Side by side installation of different versions would be difficult if not impossible.
 Citrus Perl
