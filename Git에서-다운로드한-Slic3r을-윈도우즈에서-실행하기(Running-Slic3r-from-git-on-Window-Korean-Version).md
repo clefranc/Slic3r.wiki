@@ -26,14 +26,14 @@ Strawberry Perl comes with the MinGW packaged in an MSI installer, and touch the
 
 ### Citrus Perl
  * CitrusPerl 5.14를 http://www.citrusperl.com/download.html에서 다운로드하십시오. (5.12 이상 권장)
- * 압축 파일을 폴더에 풉니다. C:\dev\CitrusPerl같은 적절한 장소를 선택하고, 설치 후에는 파일을 옮길 수 없습니다.
- * C:\dev\CitrusPerl\bin에 있는 citrusutils.exe를 실행합니다.
+ * 압축 파일을 폴더에 풉니다. `C:\dev\CitrusPerl`같은 적절한 장소를 선택하고, 설치 후에는 파일을 옮길 수 없습니다.
+ * `C:\dev\CitrusPerl\bin`에 있는 citrusutils.exe를 실행합니다.
  * citrusutils라 불리우는 윈도우 프로그램이 실행될 것입니다.
  * GCC 컴파일러를 설치하기 위해 "Set GCC" 버튼을 누릅니다.
  * "Download the binary MinGW distribution used to build this Perl"를 선택후 Ok를 누릅니다. 그것은 이제 컴파일러 다운로드를 시작할 것입니다.
  * 컴파일러를 설치하기 원하는 폴더를 선택한 후 Ok를 누릅니다. (물론 C:\dev\CitrusPerl에 동일하게 설치하는 것도 가능합니다)
  *이제 citrusperl을 종료해도 됩니다.
- * C:\dev\CitrusPerl\binRun에 있는 citrusterm.bat을 실행합니다(32비트 버전을 다운로드하였다면 citrusterm32.bat로 지정되어 있을 수 있습니다), 이제 Perl 환경을 명령 프롬프트로 실행할 준비가 되었습니다.
+ * C:\dev\CitrusPerl\binRun에 있는 `citrusterm.bat`을 실행합니다(32비트 버전을 다운로드하였다면 `citrusterm32.bat`로 지정되어 있을 수 있습니다), 이제 Perl 환경을 명령 프롬프트로 실행할 준비가 되었습니다.
  * Then issue the following command:
 
 cpan JSON App::cpanminus
