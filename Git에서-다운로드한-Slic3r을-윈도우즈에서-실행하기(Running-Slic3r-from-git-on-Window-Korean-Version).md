@@ -46,9 +46,9 @@ Strawberry Perl은 MinGW와 함께 MSI 인스톨러로 통합되어 제공되며
  *이제 citrusperl을 종료해도 됩니다.
  * C:\dev\CitrusPerl\binRun에 있는 `citrusterm.bat`을 실행합니다(32비트 버전을 다운로드하였다면 `citrusterm32.bat`로 지정되어 있을 수 있습니다), 이제 Perl 환경을 명령 프롬프트로 실행할 준비가 되었습니다.
  * 그 다음 다음과 같은 명령어를 입력합니다:
-
-> cpan JSON App::cpanminus
-
+```
+cpan JSON App::cpanminus
+```
 아마 citrusterm 프롬프트를 Slic3r을 실행하거나 그것을 위해 Perl을 실행해야 할 때 매번 실행해야 할 수 있습니다. 이제 설치하는 것은 의존성 부분부터 계속됩니다.
 
 ### Strawberry Perl
@@ -72,10 +72,11 @@ Slic3r은 몇가지 모듈에 의존합니다. 그 모듈들을 다운로드 한
 
 * 먼저, 여러분의 Perl 명령 환경이 작동하는지 검증합니다. Start the prompt as stated above, 그 다음 perl -v을 입력합니다. 이제 여러분은 몇 가지 메세지가 돌아오는 것을 확인할 수 있습니다. Perl이 설치되었는지 아닌지 확인하십시오.
 * 이제 cd 명령어를 사용하여 Slic3r 폴더로 이동한 후, 의존성 부분이 설치되어 있는지 검증하기 위해 빌드 프로세스를 진행하십시오:
-
-`cd Slic3r
+```
+cd Slic3r
 perl Build.PL
-perl Build.PL --gui`
+perl Build.PL --gui
+```
 
 ### Slic3r 시작하기
 
@@ -83,7 +84,7 @@ perl Build.PL --gui`
 
 의존성 설치가 완료되었다면, 이제 Slic3r을 명령 프롬프트에서 다음과 같이 실행할 수 있습니다:
 
-> perl slic3r.pl
+```perl slic3r.pl```
 
 slic3r을 클릭 한 번으로 실행하기 위해서는 여러분의 "wperl.exe" 파일과 "slicer.pl" 파일의 경로를 담고 있는 바로가기를 생성해야 합니다. 예를 들어, 이 문서와 같이 경로를 지정하셨다면 보통 `C:\dev\CitrusPerl\bin\wperl.exe C:\Users\YourUsername\Documents\GitHub\Slic3r\slic3r.pl` 같은 곳에 위치해 있습니다.
 
