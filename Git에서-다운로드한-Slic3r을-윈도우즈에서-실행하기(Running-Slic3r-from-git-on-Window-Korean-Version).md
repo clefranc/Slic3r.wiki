@@ -30,7 +30,7 @@ It all boils down to this git clone command: git clone git://github.com/alexrj/S
 
 Citrus Perl은 스탠드얼론 폴더에 깔끔하게 설치되며 윈도우즈 시스템을 건드리지 않습니다. MinGW는 분리되어 다운로드되며(자동으로 다운로드되지만). 설치 시에, 3D 프리뷰는 64비트 윈도우즈에서 Citrus Perl과 동작하지 않을 것인데, 이것은 MinGW가  FreeGLUT이 없기 때문입니다..
 
-Strawberry Perl comes with the MinGW packaged in an MSI installer, and touch the environment variable such that integrates itself into the Windows shell. Side by side installation of different versions would be difficult if not impossible.
+Strawberry Perl은 MinGW와 함께 MSI 인스톨러로 통합되어 제공되며, 윈도우즈 쉘과 통합되기 때문에 환경 변수를 건드립니다. 서로 다른 버전의 나란한 설치는 불가능하거나 어렵습니다.
 
 ### Citrus Perl
 
@@ -47,7 +47,7 @@ Strawberry Perl comes with the MinGW packaged in an MSI installer, and touch the
  * C:\dev\CitrusPerl\binRun에 있는 `citrusterm.bat`을 실행합니다(32비트 버전을 다운로드하였다면 `citrusterm32.bat`로 지정되어 있을 수 있습니다), 이제 Perl 환경을 명령 프롬프트로 실행할 준비가 되었습니다.
  * Then issue the following command:
 
-cpan JSON App::cpanminus
+    cpan JSON App::cpanminus
 
 아마 citrusterm 프롬프트를 Slic3r을 실행하거나 그것을 위해 Perl을 실행해야 할 때 매번 실행해야 할 수 있습니다. Now continue with the installing dependencies section.
 
