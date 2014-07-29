@@ -17,9 +17,14 @@ Git는 리눅스 커널의 개발용 도구로 만들어졌지만, 윈도우즈 
 If asked, Git bash 대신 윈도우즈 프롬프트에서 작동하는 git 툴을 선택하세요 (adjust path environment). Line ending conversions이 상관없다면, Git bash도 좋은 선택입니다.
 
 ### 소스 코드 Cloning하기
+
+***
+
 It all boils down to this git clone command: git clone git://github.com/alexrj/Slic3r.git The GUI counterparts provide their own way to start working with a repo, but at the end of the day it's doing a clone. Consults the corresponding help documents.
 
 ### 윈도우즈용 Perl 설치하기
+
+***
 
 여러분은 Citrus Perl 이나 Strawberry Perl 둘 중 하나를 선택할 수 있습니다. 어느 것이든 상관은 없습니다. 둘 다 추가적인 Perl 모듈을 설치할 수 있게 도와주는 MinGW를 포함하고 있습니다.
 
@@ -28,6 +33,9 @@ Citrus Perl은 스탠드얼론 폴더에 깔끔하게 설치되며 윈도우즈 
 Strawberry Perl comes with the MinGW packaged in an MSI installer, and touch the environment variable such that integrates itself into the Windows shell. Side by side installation of different versions would be difficult if not impossible.
 
 ### Citrus Perl
+
+***
+
  * CitrusPerl 5.14를 http://www.citrusperl.com/download.html에서 다운로드하십시오. (5.12 이상 권장)
  * 압축 파일을 폴더에 풉니다. `C:\dev\CitrusPerl`같은 적절한 장소를 선택하고, 설치 후에는 파일을 옮길 수 없습니다.
  * `C:\dev\CitrusPerl\bin`에 있는 citrusutils.exe를 실행합니다.
@@ -45,16 +53,20 @@ cpan JSON App::cpanminus
 
 Strawberry Perl
 
-    Download a copy from http://strawberryperl.com/, 5.14 and 32 bit (even on 64-bit Windows) is tested at the time of this writing.
+***
+
+    http://strawberryperl.com/에서 Strawberry Perl을 다운로드하고, 5.14 and 32 bit (64-bit Windows일지라도) is tested at the time of this writing.
     Install it, following the on screen instruction. Basically that means keep clicking Next.
     Now your command prompt is loaded with Perl. You start the command prompt with...
         In the Start Menu, All Programs, then Accessories, finally Command Prompt
         Press Win+R, type cmd, then Enter.
         For Vista/Windows 7: open the Start menu, type cmd in the search box, then Enter.
 
-Now continue with installing the dependencies section.
+이제 의존성 부분에서 설치를 계속합니다.
 
 의존성 설치
+
+***
 
 Slic3r은 몇가지 모듈에 의존합니다. 그 모듈들을 다운로드 한 후, 컴파일하고 설치할 것입니다. The cpan tool will do the magic for us.
 
@@ -75,7 +87,9 @@ To start slic3r with a single click You should create a shortcut with a target t
 
 Happy Slicing!
 
-FAQ
+### FAQ
+
+***
 
 * Got "Can't write to cpanm home '/.cpanm' You should fix it with chown/chmod first." while issuing cpanm commands.
 
