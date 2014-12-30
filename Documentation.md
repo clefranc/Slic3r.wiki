@@ -33,4 +33,4 @@
 * [Creating droplets for drag & drop slicing](http://replibot.blogspot.com/2012/01/drag-and-drop-slic3ring.html)
 * [Running perl and slic3r from a single shortcut](http://forums.reprap.org/read.php?263,140251)
 * [Installing Slic3r on Raspberry Pi](http://entropyprojects.blogspot.it/2012/08/slic3r-on-raspberry-pi.html)
-* [Tutorials in French on Geekduino.fr](http://geekuino.fr/)
+* [French unofficial documentation](https://github.com/Xav83130/Slic3r-PDF)
