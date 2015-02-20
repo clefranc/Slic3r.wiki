@@ -85,6 +85,15 @@ sudo yum install git curl gcc-c++ perl-Wx \
 
 ### Gentoo package equivalents
 
+#### Via overlay:
+```` bash
+layman -a axs
+emerge =media-gfx/Slic3r-9999
+````
+
+#### Building by Hand:
+NOTE -- letting App-cpanminus do its thing on a Gentoo Linux system has a high chance of messing up your system image!  Proceed with caution.
+
 ```` bash
 layman -a perl-experimental-snapshots
 emerge App-cpanminus
