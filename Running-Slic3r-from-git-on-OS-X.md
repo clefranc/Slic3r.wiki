@@ -53,4 +53,5 @@ An easy way to update only your locally installed modules is to parse the output
     perldoc -t perllocal | grep Module | sed -e 's/^.* "Module" //' -e 's/-/::/g' | sort | uniq | xargs cpanm -i
 
 ## Troubleshooting
-If you have installed perl via MacPorts and the build fails, try using the original OS X version of perl (/usr/bin/perl).
+* If you have installed perl via MacPorts and the build fails, try using the original OS X version of perl (/usr/bin/perl).
+* If the build still fails, install the dependencies manually. This should fix issues with newer OS X versions.
