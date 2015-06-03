@@ -49,7 +49,7 @@ See below for more complex examples:
 ### What placeholders can I use in custom G-code?
 
 Look at the question above: you can use the same placeholders as the custom output filename format.
-In the layer-change and the final (end) custom G-code you cal also use `[current_extruder]` which returns the 0-indexed tool number.
+In the layer-change and the final (end) custom G-code you can also use `[current_extruder]` which returns the 0-indexed tool number.
 In the toolchange custom G-code you can also use the following variables which are useful in multi-extruder environments: `[next_extruder]`, `[previous_extruder]` (they return the 0-indexed tool number). You can also nest the multi-value variables like this: `[temperature_[next_extruder]]`.
 
 ### How can I have my printer start heating after my start G-code procedure is executed?
