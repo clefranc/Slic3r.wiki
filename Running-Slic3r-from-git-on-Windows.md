@@ -1,22 +1,25 @@
 Slic3r in source code form could be run with Perl and its dependencies installed. It has been tested with CitrusPerl and StrawberryPerl.
 
-You need to Get the source, install Perl, its dependencies to get Slic3r runs. The steps are outlined below.
+You need to get the source, install Perl, its dependencies to get Slic3r runs. The steps are outlined below.
 
 # Getting the source
-You could download the zipped source from the github. For this, you just download and extract them anywhere you want. You don't need to install any Git software.
-If you want to participate in the development or hacking the code, (1) install git if you don't have already, and (2) clone the repository.
+The best way for getting the source is to install git so that you can stay up-to-date easily.
 
 ## Installing Git for Windows
-Git was developed as a Linux kernel development tools, and it has evolved to have a several Windows ports. Install either one of the following:
+You can install Git by downloading this package:
+ * [Git for Windows](https://git-scm.com/download/win)
+
+If asked, choose to run git from Windows prompt (_adjust path environment_) instead of git Bash. Line ending conversions don't matter, choose the default.
+
+There are also several alternatives:
  * [GitHub for Windows](http://windows.github.com/) Simplified and GUI tools developed by GitHub team.
  * [TortoiseGit](https://code.google.com/p/tortoisegit/) GUI with shell integration. UI inspired by TortoiseSvn.
  * [Msysgit](http://code.google.com/p/msysgit/downloads/list?can=3&q=official+Git). The port of the original Git library, provides command prompt and API. The GUI ports listed above actually depends and includes a copy of msysgit.
 
-If asked, choose to run git from Windows prompt (adjust path environment) instead of git Bash. Line ending conversions don't matter, choose the default.
-
 ## Cloning the source
-It all boils down to this git clone command: `git clone git://github.com/alexrj/Slic3r.git`
-The GUI counterparts provide their own way to start working with a repo, but at the end of the day it's doing a clone. Consults the corresponding help documents.
+Open a command prompt and move to the directory where you want to create a Slic3r working copy.
+Then issue this command: `git clone git://github.com/alexrj/Slic3r.git`
+It will create a `Slic3r` directory in the current position.
 
 # Installing a Perl for Windows
 
@@ -25,6 +28,18 @@ You can choose between Citrus Perl or Strawberry Perl. Either will do. They incl
 Citrus Perl installs cleanly into a standalone folder and won't touch the Windows system in any ways. MinGW is downloaded separately (though automatically). At the time of writing, 3D preview won't work with Citrus Perl on 64-bit Windows because its MinGW lacks FreeGLUT.
 
 Strawberry Perl comes with the MinGW packaged in an MSI installer, and touch the environment variable such that integrates itself into the Windows shell. Side by side installation of different versions would be difficult if not impossible.
+
+At the time of writing we recommend Strawberry Perl 5.22 as it's the most up-to-date.
+
+## Strawberry Perl
+* Download a copy from http://strawberryperl.com/ Select version 5.22.
+* Install it, following the on screen instruction. Basically that means keep clicking Next.
+* Now your command prompt is loaded with Perl. You start the command prompt with...
+  * In the Start Menu, `All Programs`, then `Accessories`, finally `Command Prompt`
+  * Press `Win+R`, type `cmd`, then Enter.
+  * For Vista/Windows 7: open the Start menu, type `cmd` in the search box, then Enter.
+
+Now continue with installing the dependencies section.
 
 ## Citrus Perl
 * Download CitrusPerl **5.14** (preferred over 5.12) from http://www.citrusperl.com/download.html
@@ -44,21 +59,11 @@ cpan JSON App::cpanminus
 You will need to open the `citrusterm` prompt every time you want to launch Slic3r, or run Perl for that matters.
 Now continue with the installing dependencies section.
 
-## Strawberry Perl
-* Download a copy from http://strawberryperl.com/, 5.14 and 32 bit (even on 64-bit Windows) is tested at the time of this writing.
-* Install it, following the on screen instruction. Basically that means keep clicking Next.
-* Now your command prompt is loaded with Perl. You start the command prompt with...
-  * In the Start Menu, `All Programs`, then `Accessories`, finally `Command Prompt`
-  * Press `Win+R`, type `cmd`, then Enter.
-  * For Vista/Windows 7: open the Start menu, type `cmd` in the search box, then Enter.
-
-Now continue with installing the dependencies section.
-
 # Installing the dependencies
-The Slic3r depends on few modules. We will be downloading, compiling and installing them. The `cpan` tool will do the magic for us.
+The Slic3r depends on few modules. We will be downloading, compiling and installing them. The `Build.PL` script will do the magic for us.
 
 * First, verify your Perl command environment is working.  Start the prompt as stated above, then type `perl -v`.  You should get some meaningful message.  Check your perl installation if not.
-* Now cd to the folder where Slic3r source code is cloned, and proceed with the Build process to verify the dependence installed:
+* Now cd to the folder where Slic3r source code is cloned, and proceed with the build process to verify the dependence installed:
 ```
 cd Slic3r
 perl Build.PL
@@ -75,10 +80,18 @@ To start slic3r with a single click You should create a shortcut with a target t
 
 Happy Slicing!
 
+# Staying up-to-date
+
+You just need a couple commands to keep your Slic3r copy up-to-date:
+
+```
+git pull
+perl Build.PL
+```
+
 # FAQ
 
 * Got "Can't write to cpanm home '/.cpanm' You should fix it with chown/chmod first." while issuing `cpanm` commands.
 
   You have to Shift-Right-click on the C: drive and click "Open Command Window Here" from the drop down list. Then in the command window type "mkdir .cpanm". You can close the command window and continue the install.
-
 
