@@ -3,7 +3,7 @@ The commands to install some of the packages are aimed at Debian/Ubuntu (apt-bas
 The following procedure has been tested on Ubuntu 14.04 LTS.
 
 ## About perl
-Slic3r lives well with perl lower than 5.16. It is suggested that you use Perl 5.14.4 to compile Slic3r. However, nowadays the version of perl that ships with your system may easily be equal to or higher than 5.16. So often times you need to acquire a lower version of perl yourself. To simplify this process, it is recommend that you use [Perlbrew](http://perlbrew.pl/) which is originally designed to solve problems like this.
+Slic3r works fine with Perl 5.12, 5.14, 5.18, 5.20, 5.22: in other words all versions except for 5.16. If your distribution ships 5.16 it is recommend that you use [Perlbrew](http://perlbrew.pl/) for installing an alternative user-land perl.
 
 ## Install Perlbrew
 This is the one that let you seamlessly switch between different versions of perl like magic :smiley: .
