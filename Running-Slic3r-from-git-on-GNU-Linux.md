@@ -5,20 +5,6 @@ The following procedure has been tested on Ubuntu 14.04 LTS.
 ## About perl
 Slic3r works fine with Perl 5.12, 5.14, 5.18, 5.20, 5.22: in other words all versions except for 5.16. If your distribution ships 5.16 it is recommend that you use [Perlbrew](http://perlbrew.pl/) for installing an alternative user-land perl.
 
-## Install Perlbrew
-This is the one that let you seamlessly switch between different versions of perl like magic :smiley: .
-Find another source of the script `perlbrewinstall`. For me @HustLion, I can't use the link on the homepage of [Perlbrew](http://perlbrew.pl/), `http://install.perlbrew.pl`, because of the Great Fire Wall I guess (yes I'm Chinese :stuck_out_tongue_winking_eye: ).
-
-```` bash
-curl -L http://xrl.us/perlbrewinstall | bash
-source ~/perl5/perlbrew/etc/bashrc
-````
-## Install Perl 5.14.4
-```` bash
-perlbrew install 5.14.4
-perlbrew switch perl-5.14.4
-````
-
 ## Install dependencies through the package manager
 
 Install the following packages:
@@ -32,10 +18,17 @@ If you also want the 3D preview you need to install these too:
 sudo apt-get install -y libxmu-dev freeglut3-dev libwxgtk-media2.8-dev
 ````
 
-Install cpanm with perlbrew:
+If you're using perlbrew, install cpanm this way:
 
 ```` bash
 perlbrew install-cpanm
+````
+
+Otherwise, install cpanm this way:
+
+```` bash
+sudo apt-get install curl
+-curl -L http://cpanmin.us | sudo perl - --sudo App::cpanminus
 ````
 
 ## Get Slic3r
@@ -47,9 +40,18 @@ cd Slic3r
 
 ## Install dependencies
 
+If you're using perlbrew, use these commands:
+
 ```` bash
 CPANM=~/perl5/perlbrew/bin/cpanm perl Build.PL
 CPANM=~/perl5/perlbrew/bin/cpanm perl Build.PL --gui
+````
+
+Otherwise use these:
+
+```` bash
+cpanm perl Build.PL
+cpanm perl Build.PL --gui
 ````
 
 (The `--gui` one is not needed if you don't need the graphical interface.)
