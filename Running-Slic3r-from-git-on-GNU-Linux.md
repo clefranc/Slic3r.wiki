@@ -29,7 +29,7 @@ sudo apt-get install -y git build-essential libgtk2.0-dev libwxgtk2.8-dev libwx-
 
 If you also want the 3D preview you need to install these too:
 ```` bash
-sudo apt-get install libxmu-dev freeglut3-dev libwxgtk-media2.8-dev
+sudo apt-get install -y libxmu-dev freeglut3-dev libwxgtk-media2.8-dev
 ````
 
 Install cpanm with perlbrew:
@@ -49,7 +49,7 @@ cd Slic3r
 
 ```` bash
 CPANM=~/perl5/perlbrew/bin/cpanm perl Build.PL
-CPANM=/home/hustlion/perl5/perlbrew/bin/cpanm perl Build.PL --gui
+CPANM=~/perl5/perlbrew/bin/cpanm perl Build.PL --gui
 ````
 
 (The `--gui` one is not needed if you don't need the graphical interface.)
