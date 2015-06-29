@@ -2,6 +2,9 @@ The commands to install some of the packages are aimed at Debian/Ubuntu (apt-bas
 
 The following procedure has been tested on Ubuntu 12.04 LTS.
 
+# About perl
+Recommend using perlbrew.
+
 ## Install dependencies through the package manager
 
 Install the following packages:
