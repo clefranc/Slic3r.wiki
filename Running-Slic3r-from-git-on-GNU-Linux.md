@@ -1,6 +1,6 @@
 The commands to install some of the packages are aimed at Debian/Ubuntu (apt-based) derivatives. Other distributions should have these packages, but precise names may vary and the command used to install them may be different. To see package names and commands for some other popular distributions, see the end of this page.
 
-The following procedure has been tested on Ubuntu 14.04 LTS.
+The following procedure has been tested on Ubuntu 14.04 LTS, for openSUSE 13.2 see below.
 
 ## About perl
 Slic3r works fine with Perl 5.12, 5.14, 5.18, 5.20, 5.22: in other words all versions except for 5.16. If your distribution ships 5.16 it is recommend that you use [Perlbrew](http://perlbrew.pl/) for installing an alternative user-land perl.
@@ -66,14 +66,29 @@ Slic3r can now be run:
 
 ## Other Distributions
 
-### openSUSE package equivalents
+### openSUSE 13.2
 
 ```` bash
-zypper install curl
-zypper install perl-Wx
-zypper install cpanm
-sudo perl Build.PL
-sudo perl Build.PL --gui
+Add opensuse build service repository with Parse::PMfile
+zypper ar -r http://download.opensuse.org/repositories/devel:/languages:/perl:/CPAN-P/openSUSE_13.2/devel:languages:perl:CPAN-P.repo  -n build:perl:cpan-p -f
+
+Install required packages
+zypper install git-core curl perl-Wx perl-App-cpanminus perl-ExtUtils-CppGuess perl-Moo perl-threads perl-Math-PlanePath perl-Class-Accessor perl-Parse-PMFile wxWidgets-ansi-devel libXmu-devel libXi-devel
+
+Clone code
+git clone https://github.com/alexrj/Slic3r.git
+
+Change to cloned directory
+cd Slic3r
+
+Build base program
+perl Build.PL
+
+Build GUI
+perl Build.PL --gui
+
+Run Slic3r
+./slic3r.pl
 ````
 
 ### Fedora 17 package equivalents
